@@ -32,40 +32,27 @@ function rng(s: number) {
 }
 const rand = rng(h);
 
-const hue = h % 360;
-const hue2 = (hue + 50) % 360;
-const c1 = `hsl(${hue} 72% 55%)`;
-const c2 = `hsl(${hue2} 70% 48%)`;
+// Une seule teinte (l'accent du site) : plus de dégradé de couleur aléatoire.
+// L'unicité vient de la forme de l'égaliseur, pas d'une couleur.
 
 const barCount = 30;
 const bars = Array.from({ length: barCount }, () => 40 + Math.round(rand() * 230));
-const gid = `cv${h.toString(36)}`;
 ---
 
 <div class:list={['cover', `cover-${variant}`, className]} aria-hidden="true">
   <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" role="presentation">
-    <defs>
-      <linearGradient id={`${gid}g`} x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color={c1} />
-        <stop offset="1" stop-color={c2} />
-      </linearGradient>
-      <linearGradient id={`${gid}v`} x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#0b0e14" stop-opacity="0" />
-        <stop offset="1" stop-color="#0b0e14" stop-opacity="0.55" />
-      </linearGradient>
-    </defs>
-    <rect width="1200" height="400" fill={`url(#${gid}g)`} />
+    <rect width="1200" height="400" fill="#131826" />
     {/* ondes sonores */}
     <path
       d="M0 250 q 60 -70 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0"
       fill="none"
-      stroke="rgba(255,255,255,0.22)"
+      stroke="rgba(37,208,164,0.32)"
       stroke-width="4"
     />
     <path
       d="M0 300 q 60 -50 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0"
       fill="none"
-      stroke="rgba(255,255,255,0.14)"
+      stroke="rgba(37,208,164,0.18)"
       stroke-width="4"
     />
     {/* égaliseur */}
@@ -77,16 +64,15 @@ const gid = `cv${h.toString(36)}`;
           width="22"
           height={bh}
           rx="11"
-          fill="rgba(255,255,255,0.16)"
+          fill="rgba(37,208,164,0.16)"
         />
       ))
     }
-    <rect width="1200" height="400" fill={`url(#${gid}v)`} />
     {icon && (
       <g
         transform="translate(525 125) scale(6.25)"
         fill="none"
-        stroke="#ffffff"
+        stroke="#25d0a4"
         stroke-width="1.25"
         stroke-linecap="round"
         stroke-linejoin="round"

@@ -13,9 +13,14 @@
   --border: #2c3550;
   --text: #e8ecf4;
   --text-muted: #9aa6c0;
-  --primary: #4f8cff;
-  --primary-hover: #6da0ff;
+  /* UN SEUL ACCENT : le turquoise. `--primary` et `--accent` désignent la même
+     couleur (on garde les deux noms pour ne pas toucher chaque composant). Le bleu
+     n'existe plus dans l'interface ; il ne reste que dans les illustrations. */
+  --primary: #25d0a4; /* 9,8:1 sur --bg · 8,2:1 sur --surface */
+  --primary-hover: #2fe3b6;
   --accent: #25d0a4;
+  --on-accent: #06231b; /* texte sur fond turquoise : 8,4:1 */
+  --field: #6b7899; /* bord des champs de saisie : 4,4:1 sur --bg, 3,7:1 sur --surface */
   --warning: #ffb454;
   --danger: #ff6b6b;
 
@@ -181,7 +186,7 @@ li {
   align-items: center;
   gap: var(--space-2);
   background: var(--primary);
-  color: #fff;
+  color: var(--on-accent);
   padding: var(--space-3) var(--space-6);
   border-radius: var(--radius-sm);
   font-weight: 600;
@@ -292,7 +297,7 @@ tbody tr:hover {
   left: -999px;
   top: 0;
   background: var(--primary);
-  color: #fff;
+  color: var(--on-accent);
   padding: var(--space-2) var(--space-4);
   z-index: 100;
 }
@@ -340,4 +345,25 @@ tbody tr:hover {
 .list-no li::before {
   color: var(--danger);
   --list-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18 18 6M6 6l12 12'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   Liens dans le texte : soulignés.
+   Le turquoise des liens ne se distingue du texte clair que d'environ 1,7:1,
+   très en dessous des 3:1 exigés : un lien ne doit pas reposer sur la couleur
+   seule. Les liens de navigation, boutons et cartes restent sans soulignement.
+   ============================================================ */
+main :is(p, li, td, dd, summary) a:not(.btn) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+main :is(p, li, td, dd, summary) a:not(.btn):hover {
+  text-decoration-thickness: 2px;
+}
+main .breadcrumbs li a {
+  text-decoration: none;
+}
+main .breadcrumbs li a:hover {
+  text-decoration: underline;
 }
