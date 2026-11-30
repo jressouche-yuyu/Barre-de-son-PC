@@ -9,7 +9,7 @@ ces fichiers, et vers eux seuls, que les routines Claude Code sont pointées.
 | Routine | Playbook | Rôle | Cadence |
 |---|---|---|---|
 | **R1 — Blog** | [`scripts/veille-playbook.md`](../scripts/veille-playbook.md) | veille et rédaction d'un article | 2 réveils par jour ouvré |
-| **R2 — Prix** | [`scripts/prix-playbook.md`](../scripts/prix-playbook.md) | contrôle de gamme et de disponibilité des 13 produits | hebdomadaire |
+| **R2 — Prix** | [`scripts/prix-playbook.md`](../scripts/prix-playbook.md) | contrôle de gamme et de disponibilité des 17 produits | hebdomadaire |
 | **R3 — Liens** | [`scripts/liens-playbook.md`](../scripts/liens-playbook.md) | santé des liens internes et des redirections `/go/` | hebdomadaire |
 | **R4 — Classements** | [`scripts/classements-playbook.md`](../scripts/classements-playbook.md) | classements, fiches produit, sélection du mois | bimensuelle |
 

@@ -238,9 +238,9 @@ console.log(`\n${dirs.length - ko}/${dirs.length} destinations /go/ conformes.`)
 EOF
 ```
 
-Référence mesurée le 30/11/2026 : **12/12 conformes**. Un produit en `fin-de-commercialisation`
+Référence mesurée le 30/11/2026 : **12/12 conformes** avant l'ajout de quatre fiches (Creative Stage Pro, Sound Blaster GS5, Logitech G560, Razer Nommo V2) : on en attend ensuite **16/16**. Un produit en `fin-de-commercialisation`
 n'a **volontairement plus de page `/go/`** (plus aucun lien marchand, règle de Jonas) : le
-nombre de pages est donc celui des produits encore commercialisés, pas 13. Neuf produits ont un
+nombre de pages est donc celui des produits encore commercialisés, pas 13. Douze produits ont un
 `amazonAsin` (destination `amazon.fr/dp/<ASIN>?tag=jrgrowth-21`), les autres restent des
 recherches `amazon.fr/s?k=<nom>&tag=jrgrowth-21` — c'est normal.
 Toute ligne `KO` a sa cause dans `src/data/soundbars.ts`, `src/lib/affiliate.ts` ou

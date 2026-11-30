@@ -1,6 +1,6 @@
 # Faits produits — base anti-hallucination
 
-**Relevé le 2026-09-07 depuis `src/data/soundbars.ts` (13 produits) et `src/data/types.ts`.**
+**Relevé le 2026-09-07 depuis `src/data/soundbars.ts` (13 produits), complété le 2026-11-30 (17 produits) — `src/data/types.ts`.**
 
 ## À quoi sert ce fichier
 
@@ -66,12 +66,14 @@ Valeurs possibles de `connectivity` (liste fermée, `ConnectivityType`) : `USB-C
 
 ---
 
-## Les 13 produits, dans l'ordre du fichier source
+## Les 17 produits, dans l'ordre du fichier source
 
 1. `razer-leviathan-v2-pro` — 2. `razer-leviathan-v2` — 3. `creative-sound-blaster-katana-v2` —
 4. `creative-sound-blaster-katana-v2x` — 5. `razer-leviathan-v2-x` — 6. `creative-stage-v2` —
 7. `creative-sound-blaster-gs3` — 8. `creative-stage-air-v2` — 9. `creative-stage-360` —
-10. `logitech-z407` — 11. `edifier-mg300` — 12. `trust-gxt-620-axon` — 13. `edifier-g1500`
+10. `logitech-z407` — 11. `edifier-mg300` — 12. `trust-gxt-620-axon` — 13. `edifier-g1500` —
+14. `creative-stage-pro` — 15. `creative-sound-blaster-gs5` — 16. `logitech-g560` —
+17. `razer-nommo-v2` (14 à 17 ajoutés le 2026-11-30)
 
 ---
 
@@ -305,6 +307,75 @@ Valeurs possibles de `connectivity` (liste fermée, `ConnectivityType`) : `USB-C
 
 ---
 
+# Produits ajoutés le 2026-11-30 (14 à 17)
+
+Quatre fiches ajoutées le 30/11/2026, caractéristiques relevées sur les pages officielles des
+constructeurs (Creative, Razer) ou, à défaut, sur les spécifications publiées par Logitech et
+ses revendeurs. Les compteurs globaux et les tableaux d'orthographe plus bas ont été mis à jour
+pour 17 produits.
+
+## Creative Stage Pro
+
+- Marque : Creative · Slug : `creative-stage-pro` · Sortie : 2025
+- Canaux / haut-parleurs : barre 2 × 20 W RMS + caisson 40 W RMS à long débattement (2.1)
+- Caisson dédié : oui (filaire) · Micro intégré : non · RGB : **non**
+- Connectique : USB-C, Bluetooth, Optique, HDMI ARC — **aucune prise jack**
+- Puissance : **80 W RMS** · **160 W crête**
+- Réponse en fréquence annoncée : 50 Hz – 20 kHz
+- Dimensions (L×H×P) : 55 × 11,2 × 8,1 cm (barre)
+- Particularité : technologie SuperWide, deux modes d'écoute (proche / éloigné), Dolby Audio, Bluetooth 5.3, télécommande IR.
+- Public visé : bureau ou petit salon, PC + télé + console sur un seul système
+- Notes éditoriales /10 — globale 8,0 · son 8 · basses 8 · ergonomie 8 · connectique 8,5 · rapport qualité-prix 8,5
+- ⚠ Piège : **Stage Pro ≠ Stage V2 ≠ Stage Air V2 ≠ Stage 360.** La Stage V2 est arrêtée ; la Stage Pro est un autre produit, plus récent.
+
+## Creative Sound Blaster GS5
+
+- Marque : Creative · Slug : `creative-sound-blaster-gs5` · Sortie : 2024
+- Canaux / haut-parleurs : 2 haut-parleurs large bande « racetrack » de 15 W RMS + tube de résonance arrière
+- Caisson dédié : **non** · Micro intégré : non · RGB : oui (sous la barre)
+- Connectique : USB-C, Bluetooth, Jack 3,5 mm, Optique (plus sortie casque)
+- Puissance : **30 W RMS** · **60 W crête**
+- Réponse en fréquence annoncée : 65 Hz – 20 kHz
+- Dimensions (L×H×P) : 51 × 10,3 × 8,3 cm
+- Particularité : SuperWide (modes proche / éloigné), alimentation par adaptateur secteur, télécommande IR.
+- Version Bluetooth : 5.3
+- Public visé : bureau gaming, barre sous écran avec éclairage et sortie casque
+- Notes éditoriales /10 — globale 7,3 · son 7 · basses 6,5 · ergonomie 8,5 · connectique 8 · rapport qualité-prix 8
+- ⚠ Piège : **GS5 ≠ GS3** (même gamme Sound Blaster GS, produits différents, puissances différentes).
+
+## Logitech G560
+
+- Marque : Logitech · Slug : `logitech-g560` · Sortie : 2018
+- Canaux / haut-parleurs : 2 satellites 2,5" (2 × 30 W) + caisson 6,5" (60 W)
+- Caisson dédié : oui · Micro intégré : non · RGB : oui (LIGHTSYNC)
+- Connectique : USB-A, Bluetooth, Jack 3,5 mm
+- Puissance : **120 W RMS** · **240 W crête**
+- Réponse en fréquence annoncée : 40 Hz – 18 kHz
+- Dimensions (L×H×P) : 14,7 × 16,5 × 11,7 cm — **un satellite** (valeurs approximatives, à confirmer)
+- Particularité : DTS:X Ultra 7.1 annoncé par Logitech, éclairage LIGHTSYNC qui réagit au jeu, à l'écran ou à l'audio via Logitech G HUB.
+- Version Bluetooth : 4.1
+- Public visé : joueurs qui veulent du volume, des basses et de l'ambiance lumineuse sur un grand bureau
+- Notes éditoriales /10 — globale 7,9 · son 8 · basses 8,5 · ergonomie 7 · connectique 7 · rapport qualité-prix 7,5
+- 🚫 **CE N'EST PAS UNE BARRE DE SON.** C'est un kit 2.1 (deux satellites + caisson), comme le Logitech Z407.
+- ⚠ Piège : le catalogue compte **deux** 120 W RMS : le G560 et la Creative Stage 360.
+
+## Razer Nommo V2
+
+- Marque : Razer · Slug : `razer-nommo-v2` · Sortie : 2023
+- Canaux / haut-parleurs : 2 haut-parleurs large bande 3,2" (83 mm) à phase plugs aluminium + caisson 5,5" (140 mm) à émission vers le bas
+- Caisson dédié : oui (filaire) · Micro intégré : non · RGB : oui (Chroma, projection arrière)
+- Connectique : USB-C, Bluetooth — **ni jack, ni optique** sur la fiche officielle
+- Puissance : RMS **non communiquée par le constructeur** · crête **non communiquée par le constructeur**
+- Réponse en fréquence annoncée : 40 Hz – 20 kHz
+- Dimensions (L×H×P) : 13 × 18,4 × 18,1 cm — **une enceinte** (le caisson mesure 26,5 × 30 × 26,5 cm)
+- Particularité : THX Spatial Audio (7.1 virtuel), profils de jeu THX, Razer Chroma RGB, Bluetooth 5.3, réglages par Razer Synapse.
+- Public visé : bureau gaming haut de gamme qui veut un 2.1 de marque avec spatialisation THX
+- Notes éditoriales /10 — globale 8,0 · son 8,5 · basses 8 · ergonomie 7,5 · connectique 7 · rapport qualité-prix 6,5
+- 🚫 **CE N'EST PAS UNE BARRE DE SON.** C'est un kit 2.1 (deux enceintes + caisson filaire).
+- ⚠ Piège : **Nommo V2 ≠ Nommo V2 Pro ≠ Nommo V2 X.** Le Pro a un caisson sans fil, le X n'a pas de caisson. Seul le Nommo V2 est au catalogue. Ne produire aucune puissance en watts pour ce modèle.
+
+---
+
 # Désambiguïsation
 
 Les confusions ci-dessous sont celles qu'un modèle de langage commet **spontanément**, parce que
@@ -392,11 +463,15 @@ Règles :
 | Edifier MG300 | 5 W | non communiqué |
 | Trust GXT 620 Axon | 6 W | 12 W |
 | Edifier G1500 | 5 W | non communiqué |
+| Creative Stage Pro | 80 W | 160 W |
+| Creative Sound Blaster GS5 | 30 W | 60 W |
+| Logitech G560 | 120 W | 240 W |
+| Razer Nommo V2 | non communiqué | non communiqué |
 
 Il n'existe donc **aucun classement complet par puissance** possible sur ce catalogue :
 
-- **5 produits sans RMS** : `razer-leviathan-v2-pro`, `creative-sound-blaster-katana-v2`,
-  `razer-leviathan-v2-x`, `creative-sound-blaster-gs3`, `creative-stage-air-v2`
+- **6 produits sans RMS** : `razer-leviathan-v2-pro`, `creative-sound-blaster-katana-v2`,
+  `razer-leviathan-v2-x`, `creative-sound-blaster-gs3`, `creative-stage-air-v2`, `razer-nommo-v2`
 - **5 produits sans crête** : `razer-leviathan-v2-pro`, `razer-leviathan-v2`,
   `razer-leviathan-v2-x`, `edifier-mg300`, `edifier-g1500`
 - **2 produits sans aucune puissance** : `razer-leviathan-v2-pro`, `razer-leviathan-v2-x`
@@ -437,7 +512,7 @@ Règles :
 
 ## 5. Creative Stage ≠ Creative Sound Blaster Katana ≠ Creative Sound Blaster GS
 
-Creative est la marque la plus représentée du catalogue (6 produits sur 13) avec **trois gammes
+Creative est la marque la plus représentée du catalogue (8 produits sur 17) avec **trois gammes
 distinctes** qu'un modèle fusionne facilement.
 
 | Gamme | Produits du catalogue | Positionnement |
@@ -500,20 +575,20 @@ qu'un modèle les produit volontiers en introduction de guide.
 
 | Phrase à ne pas écrire | Pourquoi elle est fausse |
 |---|---|
-| « Toutes nos barres ont un caisson de basses » | 6 produits sur 13 n'en ont pas (`hasSubwoofer: false`) |
+| « Toutes nos barres ont un caisson de basses » | 7 produits sur 17 n'en ont pas (`hasSubwoofer: false`) |
 | « Toutes nos barres sont Bluetooth » | `trust-gxt-620-axon` n'a pas de Bluetooth |
-| « Toutes nos barres sont RGB » | 4 produits ne le sont pas : `creative-stage-v2`, `creative-stage-air-v2`, `creative-stage-360`, `logitech-z407` |
+| « Toutes nos barres sont RGB » | 5 produits ne le sont pas : `creative-stage-v2`, `creative-stage-air-v2`, `creative-stage-360`, `creative-stage-pro`, `logitech-z407` |
 | « Toutes nos barres ont un micro pour la visio » | **Un seul** produit a un micro : `edifier-mg300` |
 | « Toutes nos barres se branchent en USB » | `creative-stage-360` n'a aucun USB |
-| « Toutes nos barres ont une prise jack » | 4 produits n'en ont pas : `razer-leviathan-v2`, `razer-leviathan-v2-x`, `creative-stage-360`, `edifier-mg300` |
-| « Nos 13 barres de son » | 11 barres + 1 kit 2.1 + 1 paire 2.0. Dire « nos 13 produits » ou « nos 11 barres de son » |
-| « La plus puissante de notre sélection » | Indéfini : 4 produits sans RMS, 4 sans crête, 2 sans aucune puissance |
-| « Toutes nos barres descendent à 40 Hz » | La réponse en fréquence est **absente sur 7 produits sur 13** |
+| « Toutes nos barres ont une prise jack » | 6 produits n'en ont pas : `razer-leviathan-v2`, `razer-leviathan-v2-x`, `creative-stage-360`, `edifier-mg300`, `creative-stage-pro`, `razer-nommo-v2` |
+| « Nos 17 barres de son » | 13 barres + 3 kits 2.1 (`logitech-z407`, `logitech-g560`, `razer-nommo-v2`) + 1 paire 2.0 (`edifier-g1500`). Dire « nos 17 produits » ou « nos 13 barres de son » |
+| « La plus puissante de notre sélection » | Indéfini : plusieurs produits sans RMS ni crête, et deux produits à 120 W RMS (`creative-stage-360`, `logitech-g560`) |
+| « Toutes nos barres descendent à 40 Hz » | La réponse en fréquence est **absente sur 7 produits sur 17** |
 
-Compteurs de contrôle (dérivés de la donnée au 2026-09-07, à revérifier si le catalogue change) :
-13 produits · 11 barres de son · 7 avec caisson · 1 avec micro · 9 avec RGB · 12 avec Bluetooth ·
-8 en USB-C · 4 en USB-A · 1 sans USB · 4 avec HDMI ARC · 4 avec optique · 9 avec jack ·
-6 avec réponse en fréquence renseignée · aucun avec Wi-Fi.
+Compteurs de contrôle (dérivés de la donnée au 2026-11-30, à revérifier si le catalogue change) :
+17 produits · 13 barres de son · 10 avec caisson · 1 avec micro · 12 avec RGB · 16 avec Bluetooth ·
+11 en USB-C · 5 en USB-A · 1 sans USB · 5 avec HDMI ARC · 6 avec optique · 11 avec jack ·
+10 avec réponse en fréquence renseignée · aucun avec Wi-Fi.
 
 ---
 
@@ -538,7 +613,7 @@ orthographe flottante coûte directement en citations.
 | **Edifier** | Ediffier, EDIFIER, Edifier Technology (hors mention de la raison sociale) |
 | **Trust** | TRUST, Trust Gaming (le champ `brand` est `Trust`), Trust GXT (GXT est la gamme, pas la marque) |
 
-## Produits (13)
+## Produits (17)
 
 | Écriture correcte (= champ `name`) | Variantes à ne jamais utiliser |
 |---|---|
@@ -547,7 +622,7 @@ orthographe flottante coûte directement en citations.
 | **Creative Sound Blaster Katana V2** | SoundBlaster Katana v2, Sound Blaster Katana 2, Creative Katana V2, Katana V2 Pro, Creative Sound Blaster Katana V2 Pro, Creative Stage Katana V2 |
 | **Creative Sound Blaster Katana V2X** | Katana V2 X (avec espace — c'est l'orthographe Razer), SoundBlaster Katana V2X, Creative Katana V2X, Katana V2 Lite, Katana V2x |
 | **Razer Leviathan V2 X** | Leviathan V2X (sans espace — c'est l'orthographe Creative), Razer Leviathan V2-X, Leviathan V2 x, Razer Leviathan X |
-| **Creative Stage V2** | Creative Stage v2, Creative Sound Blaster Stage V2, Stage 2, Creative Stage V2 Air, Creative Stage Pro |
+| **Creative Stage V2** | Creative Stage v2, Creative Sound Blaster Stage V2, Stage 2, Creative Stage V2 Air |
 | **Creative Sound Blaster GS3** | SoundBlaster GS3, Sound Blaster GS-3, Creative GS3 Pro, Sound Blaster G3, Creative Stage GS3 |
 | **Creative Stage Air V2** | Creative Air Stage V2, Creative Stage V2 Air, Stage Air 2, Creative Stage Air, Creative Stage Air V2 Pro |
 | **Creative Stage 360** | Creative Stage V360, Stage 360 V2, Creative Sound Blaster Stage 360, Creative 360, Creative Stage 3.60 |
@@ -555,6 +630,10 @@ orthographe flottante coûte directement en citations.
 | **Edifier MG300** | Edifier MG-300, Edifier MG 300, MG300 Pro, Edifier MG3000, Edifier M300 |
 | **Trust GXT 620 Axon** | Trust GXT620 Axon, Trust Axon GXT 620, Trust GXT 620, Trust Axon, GXT 620 Axone |
 | **Edifier G1500** | Edifier G-1500, Edifier G 1500, Edifier G1500 Pro, Edifier G1500 Max, Edifier G15000, barre de son Edifier G1500 |
+| **Creative Stage Pro** | Creative Stage V2 Pro, Creative Stage Pro V2, Stage Pro 2.1 (sans la marque), Creative Sound Blaster Stage Pro, Creative Stage Air Pro |
+| **Creative Sound Blaster GS5** | SoundBlaster GS5, Sound Blaster GS-5, Creative GS5 Pro, Creative Stage GS5, Sound Blaster G5 |
+| **Logitech G560** | Logitech G-560, Logitech G 560, Logitech G560 Pro, Logitech G560 Lightsync (sans « G560 »), Logi G560 |
+| **Razer Nommo V2** | Razer Nommo 2, Nommo v2, Razer Nommo V.2, Razer Nommo V2 Pro (autre produit, non catalogué), Razer Nommo V2 X (autre produit, non catalogué) |
 
 ### Formes courtes autorisées
 

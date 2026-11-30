@@ -816,6 +816,270 @@ const saisie: SoundbarInput[] = [
     availability: 'disponible',
     releaseYear: 2023,
   },
+  {
+    slug: 'creative-stage-pro',
+    name: 'Creative Stage Pro',
+    amazonAsin: 'B0FC6CCHFQ',
+    brand: 'Creative',
+    price: 100,
+    currency: 'EUR',
+    scores: { son: 8, basses: 8, ergonomie: 8, connectique: 8.5, rapportQualitePrix: 8.5 },
+    verdict:
+      'Une vraie barre 2.1 avec caisson, HDMI ARC et Dolby Audio, taillée pour un bureau comme pour un petit salon.',
+    summary:
+      'La Stage Pro associe une barre de 55 cm et un caisson de basses filaire : 80 W RMS (160 W crête) pour une réponse de 50 Hz à 20 kHz. Creative met en avant la technologie SuperWide, deux modes d\'écoute (proche pour le bureau, éloigné pour le salon) et le Dolby Audio. Côté connexions, elle propose HDMI ARC, optique, USB et Bluetooth 5.3. D\'après les caractéristiques constructeur, elle vise ceux qui veulent un seul système pour le PC et la télé.',
+    pros: [
+      'Caisson de basses inclus (80 W RMS, 160 W crête)',
+      'HDMI ARC, optique, USB et Bluetooth 5.3',
+      'Deux modes d\'écoute : proche (bureau) et éloigné (salon)',
+      'Dolby Audio et télécommande IR fournie',
+    ],
+    cons: [
+      'Pas de prise jack 3,5 mm',
+      'Caisson filaire (câble d\'environ 2 m) : emplacement imposé',
+      'Encombrement : barre de 55 cm et caisson à poser au sol ou sur le bureau',
+    ],
+    bestFor: 'Bureau ou petit salon : PC, télé et console sur un seul système 2.1',
+    connectivity: ['USB-C', 'Bluetooth', 'Optique', 'HDMI ARC'],
+    driverConfig: 'Barre 2 × 20 W RMS + caisson 40 W RMS à long débattement (2.1)',
+    powerRmsWatts: 80,
+    powerPeakWatts: 160,
+    frequencyResponse: '50 Hz – 20 kHz',
+    hasSubwoofer: true,
+    hasMicrophone: false,
+    hasRGB: false,
+    dimensionsCm: { width: 55, height: 11.2, depth: 8.1 },
+    image: '/images/products/creative-stage-pro.webp',
+    imageAlt: 'Barre de son Creative Stage Pro avec son caisson de basses et sa télécommande',
+    tutorial: {
+      intro:
+        'La Stage Pro se branche en USB sur le PC, ou en HDMI ARC sur une télé. Le mode d\'écoute se choisit selon la distance.',
+      steps: [
+        {
+          title: 'Poser la barre et le caisson',
+          body: 'Place la barre sous l\'écran et le caisson à côté (son câble fait environ 2 m), puis branche l\'adaptateur secteur.',
+        },
+        {
+          title: 'Brancher sur le PC',
+          body: 'Relie la barre au PC avec le câble USB A vers C fourni. Sélectionne la Stage Pro comme sortie par défaut dans Windows.',
+        },
+        {
+          title: 'Ou la brancher sur une télé',
+          body: 'Utilise un câble HDMI sur la prise ARC de la télé, ou la sortie optique si elle n\'a pas d\'ARC.',
+        },
+        {
+          title: 'Choisir le mode d\'écoute',
+          body: 'La télécommande bascule entre le mode proche (bureau) et le mode éloigné (salon), et active ou non le Dolby Audio.',
+        },
+      ],
+      tips: [
+        'Pour un usage à 50 cm de l\'écran, reste en mode proche : l\'image sonore est plus resserrée.',
+        'Le Bluetooth 5.3 sert à écouter la musique du téléphone sans toucher au PC.',
+      ],
+    },
+    lastUpdated: '2026-11-30',
+    priceCheckedAt: '2026-11-30',
+    availability: 'disponible',
+    releaseYear: 2025,
+  },
+  {
+    slug: 'creative-sound-blaster-gs5',
+    name: 'Creative Sound Blaster GS5',
+    amazonAsin: 'B0DH85C3VV',
+    brand: 'Creative',
+    price: 78,
+    currency: 'EUR',
+    scores: { son: 7, basses: 6.5, ergonomie: 8.5, connectique: 8, rapportQualitePrix: 8 },
+    verdict:
+      'Barre gaming compacte avec éclairage RVB, branchée en USB-C, avec télécommande et sortie casque : la polyvalente de bureau.',
+    summary:
+      'La GS5 est une barre d\'une seule pièce de 51 cm : 2 × 15 W RMS (30 W RMS, 60 W crête) pour une réponse de 65 Hz à 20 kHz. Elle se branche en USB-C au PC, ou en optique, jack 3,5 mm et Bluetooth 5.3, et ajoute un éclairage RVB sous la barre, une télécommande IR et une sortie casque. Creative met en avant la technologie SuperWide, avec un mode proche pour le bureau et un mode éloigné pour le salon. Elle s\'alimente par adaptateur secteur.',
+    pros: [
+      'Éclairage RVB sous la barre (jusqu\'à 16,8 millions de couleurs)',
+      'USB-C, optique, jack 3,5 mm et Bluetooth 5.3',
+      'Sortie casque et télécommande IR fournie',
+      'Format de 51 cm, adapté sous un écran',
+    ],
+    cons: [
+      'Pas de caisson : grave limité (à partir de 65 Hz)',
+      'Alimentation par adaptateur secteur, pas par USB seul',
+      'Application Creative limitée à iOS d\'après le constructeur',
+    ],
+    bestFor: 'Bureau gaming : barre sous écran avec éclairage et sortie casque',
+    connectivity: ['USB-C', 'Bluetooth', 'Jack 3.5mm', 'Optique'],
+    driverConfig: '2 haut-parleurs large bande « racetrack » de 15 W RMS + tube de résonance arrière',
+    powerRmsWatts: 30,
+    powerPeakWatts: 60,
+    frequencyResponse: '65 Hz – 20 kHz',
+    hasSubwoofer: false,
+    hasMicrophone: false,
+    hasRGB: true,
+    dimensionsCm: { width: 51, height: 10.3, depth: 8.3 },
+    image: '/images/products/creative-sound-blaster-gs5.webp',
+    imageAlt: 'Barre de son gaming Creative Sound Blaster GS5 avec télécommande et éclairage RVB multicolore',
+    tutorial: {
+      intro:
+        'La GS5 se branche en USB-C au PC et s\'alimente sur secteur. La télécommande règle l\'éclairage et le mode d\'écoute.',
+      steps: [
+        {
+          title: 'Alimenter la barre',
+          body: 'Branche l\'adaptateur secteur fourni : la GS5 ne s\'alimente pas par le câble USB.',
+        },
+        {
+          title: 'Brancher sur le PC',
+          body: 'Relie la barre au PC avec le câble USB-A vers USB-C fourni, puis choisis la GS5 comme sortie audio dans Windows.',
+        },
+        {
+          title: 'Régler le mode d\'écoute',
+          body: 'La télécommande bascule la technologie SuperWide entre le mode proche (bureau) et le mode éloigné (salon).',
+        },
+        {
+          title: 'Choisir l\'éclairage',
+          body: 'Plusieurs préréglages RVB se choisissent à la télécommande, sous la barre.',
+        },
+      ],
+      tips: [
+        'La prise casque en sortie permet de brancher un casque directement sur la barre, sans changer de matériel.',
+        'Pour la musique du téléphone, le Bluetooth 5.3 évite de brancher un câble.',
+      ],
+    },
+    lastUpdated: '2026-11-30',
+    priceCheckedAt: '2026-11-30',
+    availability: 'disponible',
+    releaseYear: 2024,
+  },
+  {
+    slug: 'logitech-g560',
+    name: 'Logitech G560',
+    amazonAsin: 'B079VVQS1R',
+    brand: 'Logitech',
+    price: 130,
+    currency: 'EUR',
+    scores: { son: 8, basses: 8.5, ergonomie: 7, connectique: 7, rapportQualitePrix: 7.5 },
+    verdict:
+      'Un kit 2.1 de 120 W RMS dont l\'éclairage LIGHTSYNC réagit au jeu : le plus spectaculaire de sa gamme, malgré son âge.',
+    summary:
+      'Le G560 est un système 2.1 : deux satellites de 2,5 pouces et un caisson de 6,5 pouces, pour 120 W RMS (240 W crête) et une réponse de 40 Hz à 18 kHz. Logitech annonce un son DTS:X Ultra 7.1 et un éclairage RVB LIGHTSYNC dont les couleurs peuvent réagir à l\'image affichée ou à l\'audio. Il se connecte en USB, en jack 3,5 mm ou en Bluetooth 4.1. Lancé en 2018, il reste vendu par Logitech.',
+    pros: [
+      '120 W RMS avec un vrai caisson de 6,5 pouces',
+      'Éclairage LIGHTSYNC qui réagit au jeu et à l\'audio',
+      'Trois entrées : USB, jack 3,5 mm et Bluetooth',
+      'Logiciel G HUB pour régler le son et les lumières',
+    ],
+    cons: [
+      'Conception de 2018 : Bluetooth 4.1',
+      'Encombrement : caisson d\'environ 40 cm de haut',
+      'Deux satellites et un caisson, pas une barre',
+      'Éclairage avancé dépendant du logiciel Logitech',
+    ],
+    bestFor: 'Joueurs qui veulent du volume, des basses et de l\'ambiance lumineuse sur un grand bureau',
+    connectivity: ['USB-A', 'Bluetooth', 'Jack 3.5mm'],
+    driverConfig: '2 satellites 2,5" (2 × 30 W) + caisson 6,5" (60 W) (2.1)',
+    powerRmsWatts: 120,
+    powerPeakWatts: 240,
+    frequencyResponse: '40 Hz – 18 kHz',
+    hasSubwoofer: true,
+    hasMicrophone: false,
+    hasRGB: true,
+    dimensionsCm: { width: 14.7, height: 16.5, depth: 11.7 },
+    image: '/images/products/logitech-g560.webp',
+    imageAlt: 'Kit 2.1 Logitech G560 avec deux satellites éclairés en bleu et son caisson de basses',
+    tutorial: {
+      intro:
+        'Branche le caisson au secteur, relie les satellites, puis choisis la source (USB, jack ou Bluetooth). L\'éclairage se règle dans Logitech G HUB.',
+      steps: [
+        {
+          title: 'Relier les satellites au caisson',
+          body: 'Branche les deux satellites au caisson avec les câbles fournis, puis alimente le caisson sur secteur.',
+        },
+        {
+          title: 'Brancher sur le PC',
+          body: 'Utilise le câble USB pour un son numérique et l\'éclairage piloté, ou le jack 3,5 mm. Sélectionne le G560 comme sortie par défaut dans Windows.',
+        },
+        {
+          title: 'Installer Logitech G HUB',
+          body: 'Le logiciel gratuit de Logitech règle l\'égaliseur et les effets LIGHTSYNC (réaction au jeu, à l\'écran ou à la musique).',
+        },
+        {
+          title: 'Utiliser le Bluetooth',
+          body: 'Le bouton Bluetooth du satellite droit permet d\'appairer un téléphone pour écouter de la musique sans passer par le PC.',
+        },
+      ],
+      tips: [
+        'Place le caisson au sol, à côté du bureau : ses basses y sont plus pleines.',
+        'Sans G HUB, le son fonctionne mais les effets d\'éclairage avancés ne sont pas disponibles.',
+      ],
+    },
+    lastUpdated: '2026-11-30',
+    priceCheckedAt: '2026-11-30',
+    availability: 'disponible',
+    releaseYear: 2018,
+  },
+  {
+    slug: 'razer-nommo-v2',
+    name: 'Razer Nommo V2',
+    amazonAsin: 'B0BXYBZZKT',
+    brand: 'Razer',
+    price: 261,
+    currency: 'EUR',
+    scores: { son: 8.5, basses: 8, ergonomie: 7.5, connectique: 7, rapportQualitePrix: 6.5 },
+    verdict:
+      'Un 2.1 de bureau signé Razer : THX Spatial Audio, éclairage Chroma à l\'arrière et caisson filaire de 5,5 pouces.',
+    summary:
+      'Le Nommo V2 associe deux enceintes à large bande de 3,2 pouces (phase plugs en aluminium) et un caisson de 5,5 pouces à émission vers le bas, pour une réponse de 40 Hz à 20 kHz. Razer met en avant le THX Spatial Audio (7.1 virtuel), des profils de jeu THX et un éclairage Chroma RGB projeté à l\'arrière des enceintes. Il se branche en USB-C et propose le Bluetooth 5.3. Razer ne communique pas la puissance en watts sur sa fiche technique.',
+    pros: [
+      'THX Spatial Audio et profils de jeu THX',
+      'Enceintes de 3,2 pouces et caisson de 5,5 pouces, jusqu\'à 40 Hz',
+      'Éclairage Chroma RGB à l\'arrière, réglable avec Synapse',
+      'USB audio et Bluetooth 5.3',
+    ],
+    cons: [
+      'Tarif élevé pour un kit dont la puissance n\'est pas annoncée',
+      'Entrées limitées à l\'USB-C et au Bluetooth d\'après la fiche officielle',
+      'Caisson filaire d\'environ 30 cm de haut',
+      'Égaliseur et éclairage passant par le logiciel Synapse',
+    ],
+    bestFor: 'Bureau gaming haut de gamme qui veut un 2.1 de marque avec spatialisation THX',
+    connectivity: ['USB-C', 'Bluetooth'],
+    driverConfig: '2 haut-parleurs large bande 3,2" (83 mm) à phase plugs aluminium + caisson 5,5" (140 mm) à émission vers le bas',
+    frequencyResponse: '40 Hz – 20 kHz',
+    hasSubwoofer: true,
+    hasMicrophone: false,
+    hasRGB: true,
+    dimensionsCm: { width: 13, height: 18.4, depth: 18.1 },
+    image: '/images/products/razer-nommo-v2.webp',
+    imageAlt: 'Enceintes Razer Nommo V2 inclinées sur leur pied avec éclairage vert, et son caisson de basses',
+    tutorial: {
+      intro:
+        'Les deux enceintes se relient au caisson, et le caisson se branche au PC en USB-C. Synapse règle ensuite le son THX et l\'éclairage.',
+      steps: [
+        {
+          title: 'Relier les enceintes au caisson',
+          body: 'Branche les connecteurs gauche et droit des enceintes au caisson, puis alimente le caisson sur secteur.',
+        },
+        {
+          title: 'Brancher sur le PC',
+          body: 'Relie le caisson au PC avec le câble USB-C fourni, puis choisis le Nommo V2 comme sortie audio dans Windows.',
+        },
+        {
+          title: 'Installer Razer Synapse',
+          body: 'Le logiciel Razer règle l\'égaliseur, le THX Spatial Audio, les profils de jeu THX et l\'éclairage Chroma.',
+        },
+        {
+          title: 'Appairer le Bluetooth',
+          body: 'La touche multifonction des enceintes lance l\'appairage Bluetooth 5.3 pour écouter la musique d\'un téléphone.',
+        },
+      ],
+      tips: [
+        'Le caisson émet vers le bas et possède un évent à l\'arrière : laisse-lui de l\'espace derrière.',
+        'Les profils THX de Synapse changent la scène sonore selon le jeu : essaie-les un par un.',
+      ],
+    },
+    lastUpdated: '2026-11-30',
+    priceCheckedAt: '2026-11-30',
+    availability: 'disponible',
+    releaseYear: 2023,
+  },
 ];
 
 /**

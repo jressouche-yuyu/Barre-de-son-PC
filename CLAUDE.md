@@ -106,7 +106,7 @@ est le seul fichier vers lequel la routine est pointée.
 | `scripts/news-check.mjs` | 17 contrôles mécaniques sur un article ; code 1 tant qu'un ✗ subsiste |
 | `scripts/news-ledger.json` + `news-record.mjs` | mémoire anti-doublon, versionnée dans Git |
 | `scripts/assign-photo.mjs` | illustration à trois étages, repli génératif garanti |
-| `scripts/faits-produits.md` | base anti-hallucination des 13 produits + désambiguïsation |
+| `scripts/faits-produits.md` | base anti-hallucination des 17 produits + désambiguïsation |
 | `scripts/verifie-rendu.mjs` | 17 contrôles sur le HTML réellement servi, après build |
 | `scripts/simule-cadence.mjs` | rejoue une année de réveils pour valider la cadence |
 | `scripts/{veille,produits,classements,liens}-playbook.md` | les quatre playbooks de routine (R1 blog, R2 fiches produits, R3 classements et sélection du mois, R4 liens) |
