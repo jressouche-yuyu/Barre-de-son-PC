@@ -15,6 +15,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Callout from '../components/Callout.astro';
+import Icon from '../components/Icon.astro';
 import { SITE } from '../consts';
 import { breadcrumbSchema } from '../lib/schema';
 import { url } from '../lib/url';
@@ -48,7 +49,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
       </p>
     </header>
 
-    <Callout title="Page en cours de complétion" icon="⚠">
+    <Callout title="Page en cours de complétion" icon="exclamation-triangle">
       <p>
         Les informations d'identité de l'éditeur et de l'hébergeur ci-dessous
         sont signalées par la mention <strong>[À COMPLÉTER]</strong> lorsqu'elles
@@ -71,7 +72,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Nom ou raison sociale</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — nom ou raison sociale de l'éditeur]</span
             >
@@ -81,7 +82,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Forme juridique</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — forme juridique : personne physique, entrepreneur
               individuel, micro-entreprise, SASU, SARL…]</span
@@ -92,7 +93,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Immatriculation</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — numéro SIRET et ville du RCS si l'éditeur est
               professionnel ; sinon indiquer « éditeur non professionnel, non
@@ -104,7 +105,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Capital social</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — montant du capital social, uniquement si l'éditeur
               est une société ; sinon supprimer cette ligne]</span
@@ -115,7 +116,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Numéro de TVA intracommunautaire</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — numéro de TVA intracommunautaire si l'éditeur y est
               assujetti ; sinon supprimer cette ligne]</span
@@ -126,7 +127,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Siège social ou domicile</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — adresse postale complète du siège social ou du
               domicile de l'éditeur]</span
@@ -141,7 +142,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Téléphone</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — numéro de téléphone de contact de l'éditeur]</span
             >
@@ -164,7 +165,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Directeur de la publication</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — nom et prénom du directeur de la publication]</span
             >
@@ -195,7 +196,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dd>
             GitHub, Inc. (service GitHub Pages)
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information à confirmer :</span
               > [À COMPLÉTER — confirmer l'hébergeur : GitHub, Inc. (GitHub Pages),
               pré-rempli d'après .github/workflows/deploy.yml et public/CNAME]</span
@@ -206,7 +207,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Adresse postale de l'hébergeur</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — adresse postale complète de l'hébergeur, à recopier
               depuis ses conditions de service officielles]</span
@@ -217,7 +218,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Téléphone de l'hébergeur</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — numéro de téléphone de l'hébergeur, à recopier
               depuis ses conditions de service officielles]</span
@@ -388,8 +389,8 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
 
   /* Marqueur d'information manquante.
      L'information n'est JAMAIS portée par la couleur seule : elle est portée
-     par les crochets, par le libellé « À COMPLÉTER », par l'icône textuelle
-     « ⚠ » et par la bordure épaisse. La couleur ne fait que renforcer. */
+     par les crochets, par le libellé « À COMPLÉTER », par le pictogramme
+     d'avertissement et par la bordure épaisse. La couleur ne fait que renforcer. */
   .todo {
     display: inline-block;
     background: var(--surface-2);

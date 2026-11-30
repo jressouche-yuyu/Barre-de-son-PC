@@ -8,6 +8,8 @@ import PrixGamme from '../../components/PrixGamme.astro';
 import { soundbars, powerLabel } from '../../data/soundbars';
 import { formatCheckedAt, formatPriceBand, isPriceFresh, priceBand } from '../../lib/prix';
 import { rankingsForSoundbar } from '../../data/rankings';
+import Icon from '../../components/Icon.astro';
+import { ICON_PATHS } from '../../lib/icons';
 import { getGuide } from '../../data/guides';
 import { getBrand } from '../../data/brands';
 import {
@@ -69,6 +71,14 @@ const specs: { label: string; value: string }[] = [
   },
   { label: 'Année', value: String(sb.releaseYear) },
 ];
+
+const ICONS = {
+  ok: ICON_PATHS['check-circle'],
+  warn: ICON_PATHS['exclamation-triangle'],
+  info: ICON_PATHS['information-circle'],
+  mid: ICON_PATHS['exclamation-circle'],
+  no: ICON_PATHS['x-circle'],
+};
 
 const brandInfo = getBrand(sb.brand.toLowerCase());
 const inRankings = rankingsForSoundbar(sb.slug);
@@ -204,7 +214,7 @@ const jsonLd = [
         <h1>{sb.name}</h1>
         {
           availabilityNotice && (
-            <Callout title={availabilityNotice.titre} icon="⚠">
+            <Callout title={availabilityNotice.titre} icon="exclamation-triangle">
               <p>{availabilityNotice.corps}</p>
               {alternative && (
                 <p>
@@ -218,7 +228,7 @@ const jsonLd = [
           )
         }
         <p class="lead">{sb.verdict}</p>
-        <p class="badge badge-accent">🎯 Idéal pour : {sb.bestFor}</p>
+        <p class="badge badge-accent"><Icon name="flag" size="1em" /> Idéal pour : {sb.bestFor}</p>
 
         <div class="buybox">
           <div class="buybox-score">
@@ -251,7 +261,7 @@ const jsonLd = [
       </div>
     </article>
 
-    <Callout title="L'essentiel" icon="⚡">
+    <Callout title="L'essentiel" icon="bolt">
       <ul>
         <li><strong>Idéal pour :</strong> {sb.bestFor}</li>
         <li><strong>Point fort :</strong> {sb.pros[0]}</li>
@@ -270,16 +280,22 @@ const jsonLd = [
 
     <section class="audience grid grid-2" aria-label="Pour qui / pas pour qui">
       <div class="aud aud-yes">
-        <h3>👍 Pour vous si…</h3>
-        <ul>
+        <h3><Icon name="check-circle" size="1.15em" /> Pour vous si…</h3>
+        <ul class="list-yes">
           {forYou.map((x) => <li>{x}</li>)}
         </ul>
       </div>
       <div class="aud aud-no">
-        <h3>👎 Passez votre chemin si…</h3>
-        <ul>
-          {notForYou.map((x) => <li>{x}</li>)}
-        </ul>
+        <h3><Icon name="x-circle" size="1.15em" /> Passez votre chemin si…</h3>
+        {
+          notForYou.length > 0 ? (
+            <ul class="list-no">
+              {notForYou.map((x) => <li>{x}</li>)}
+            </ul>
+          ) : (
+            <p>Rien de rédhibitoire d'après les caractéristiques du constructeur.</p>
+          )
+        }
       </div>
     </section>
 
@@ -315,7 +331,7 @@ const jsonLd = [
     </div>
 
     <section class="fit-check" aria-labelledby="fit-title">
-      <h2 id="fit-title">📐 Tient-elle sous votre écran ?</h2>
+      <h2 id="fit-title"><Icon name="arrows-pointing-out" size="1em" /> Tient-elle sous votre écran ?</h2>
       <p>
         La {sb.name} mesure <strong>{sb.dimensionsCm.width} cm</strong> de large.
         Renseignez la largeur de votre écran : le moniteur et la barre s'affichent
@@ -340,7 +356,7 @@ const jsonLd = [
     </section>
 
     <section class="room-check" aria-labelledby="room-title">
-      <h2 id="room-title">🔊 Adaptée à votre espace ?</h2>
+      <h2 id="room-title"><Icon name="speaker-wave" size="1em" /> Adaptée à votre espace ?</h2>
       <p>Puissance de cette barre : <strong>{powerLabel(sb)}</strong>. Choisissez votre contexte d'écoute :</p>
       <div class="fit-controls">
         <label for="room-select">Contexte</label>
@@ -396,13 +412,13 @@ const jsonLd = [
     }
 
     <section class="notice">
-      <h2>📘 Notice &amp; support</h2>
+      <h2><Icon name="book-open" size="1em" /> Notice &amp; support</h2>
       <p>
         Besoin du manuel d'utilisation de la {sb.name} (branchements, réglages,
         dépannage) ?
       </p>
       <a class="btn btn-ghost" href={manualHref} target="_blank" rel="noopener nofollow">
-        {manualIsDirect ? '📄 Télécharger la notice (PDF)' : '🔎 Trouver la notice officielle'}
+        {manualIsDirect ? (<><Icon name="arrow-down-tray" size="1em" /> Télécharger la notice (PDF)</>) : (<><Icon name="magnifying-glass" size="1em" /> Trouver la notice officielle</>)}
       </a>
     </section>
 
@@ -437,7 +453,18 @@ const jsonLd = [
     </p>
   </div>
 
-  <script is:inline define:vars={{ barWidth: sb.dimensionsCm.width, watts, wattsKnown }}>
+  <script is:inline define:vars={{ barWidth: sb.dimensionsCm.width, watts, wattsKnown, ICONS }}>
+    // Affiche une icône SVG (trait) suivie du texte. Le texte passe par textContent.
+    function setResult(el, iconName, text) {
+      el.textContent = '';
+      if (iconName) {
+        const wrap = document.createElement('span');
+        wrap.className = 'result-icon';
+        wrap.innerHTML = '<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="1.1em" height="1.1em" aria-hidden="true" focusable="false">' + ICONS[iconName] + '</svg>';
+        el.appendChild(wrap);
+      }
+      el.appendChild(document.createTextNode(text));
+    }
     // Simulateur visuel « tient sous votre écran »
     const input = document.getElementById('fit-input');
     const result = document.getElementById('fit-result');
@@ -449,7 +476,7 @@ const jsonLd = [
       const screenW = parseFloat((input?.value || '').replace(',', '.'));
       if (!result || !simBar || !monitor) return;
       if (!screenW || screenW <= 0) {
-        result.textContent = 'Renseignez la largeur de votre écran.';
+        setResult(result, null, 'Renseignez la largeur de votre écran.');
         result.className = 'fit-result';
         return;
       }
@@ -461,11 +488,11 @@ const jsonLd = [
       const clearance = +(screenW - barWidth).toFixed(1);
       if (clearance >= 0) {
         simBar.classList.remove('overflow');
-        result.textContent = `✅ Elle tient sous votre écran : ${(clearance / 2).toFixed(1)} cm de marge de chaque côté.`;
+        setResult(result, 'ok', `Elle tient sous votre écran : ${(clearance / 2).toFixed(1)} cm de marge de chaque côté.`);
         result.className = 'fit-result ok';
       } else {
         simBar.classList.add('overflow');
-        result.textContent = `⚠️ Elle dépasse de ${Math.abs(clearance)} cm (la barre est plus large que l'écran).`;
+        setResult(result, 'warn', `Elle dépasse de ${Math.abs(clearance)} cm (la barre est plus large que l'écran).`);
         result.className = 'fit-result no';
       }
     }
@@ -479,19 +506,19 @@ const jsonLd = [
     function checkRoom() {
       if (!roomResult || !roomSel) return;
       if (!wattsKnown) {
-        roomResult.textContent = 'ℹ️ Puissance non communiquée par le constructeur — fiez-vous à nos notes Son et Basses.';
+        setResult(roomResult, 'info', 'Puissance non communiquée par le constructeur — fiez-vous à nos notes Son et Basses.');
         roomResult.className = 'fit-result';
         return;
       }
       const n = need[roomSel.value];
       if (watts >= n) {
-        roomResult.textContent = `✅ Puissance suffisante (${watts} W) pour ce contexte.`;
+        setResult(roomResult, 'ok', `Puissance suffisante (${watts} W) pour ce contexte.`);
         roomResult.className = 'fit-result ok';
       } else if (watts >= n / 2) {
-        roomResult.textContent = `🟡 Convient à volume modéré (${watts} W) ; un peu juste à fort volume.`;
+        setResult(roomResult, 'mid', `Convient à volume modéré (${watts} W) ; un peu juste à fort volume.`);
         roomResult.className = 'fit-result';
       } else {
-        roomResult.textContent = `❌ Probablement trop juste (${watts} W) pour ce contexte.`;
+        setResult(roomResult, 'no', `Probablement trop juste (${watts} W) pour ce contexte.`);
         roomResult.className = 'fit-result no';
       }
     }
@@ -714,13 +741,8 @@ const jsonLd = [
     background: rgba(255, 107, 107, 0.06);
     border-color: rgba(255, 107, 107, 0.3);
   }
-  .aud-yes li::marker {
-    content: '✓ ';
-    color: var(--accent);
-  }
-  .aud-no li::marker {
-    content: '✕ ';
-    color: var(--danger);
+  .result-icon {
+    margin-right: 0.4em;
   }
   .alternatives {
     margin-top: var(--space-8);

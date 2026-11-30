@@ -1,0 +1,48 @@
+---
+/**
+ * Icône SVG « trait » du site (voir `src/lib/icons.ts`). Remplace les emojis.
+ *
+ * Décorative par défaut (`aria-hidden`) : le sens est toujours porté par le texte
+ * voisin. Pour une icône qui porte seule un sens, passer `label`.
+ *
+ * Usage : <Icon name="bolt" /> · <Icon name="check-circle" size="1.25em" />
+ */
+import { ICON_PATHS, type IconName } from '../lib/icons';
+
+interface Props {
+  name: IconName;
+  /** Taille CSS (défaut : 1.1em, suit la taille du texte). */
+  size?: string;
+  /** Texte accessible, uniquement si l'icône est seule porteuse de sens. */
+  label?: string;
+  class?: string;
+}
+
+const { name, size = '1.1em', label, class: className } = Astro.props;
+---
+
+<svg
+  class:list={['icon', `icon-${name}`, className]}
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  width={size}
+  height={size}
+  aria-hidden={label ? undefined : 'true'}
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  focusable="false"
+  set:html={ICON_PATHS[name]}
+/>
+
+<style is:global>
+  .icon {
+    display: inline-block;
+    flex: none;
+    vertical-align: -0.18em;
+  }
+</style>

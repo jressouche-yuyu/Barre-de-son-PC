@@ -304,3 +304,40 @@ tbody tr:hover {
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
+
+/* ============================================================
+   Listes à coche / croix (points forts, points faibles, « pour vous si… »).
+   Les pictogrammes viennent du même jeu que les icônes du site (Heroicons, MIT),
+   appliqués en masque pour prendre la couleur du texte voisin. Le sens est porté
+   par le titre du bloc, jamais par la couleur seule.
+   ============================================================ */
+.list-yes,
+.list-no {
+  list-style: none;
+  padding-left: 0;
+}
+.list-yes li,
+.list-no li {
+  position: relative;
+  padding-left: 1.75rem;
+}
+.list-yes li::before,
+.list-no li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.32em;
+  width: 1.1em;
+  height: 1.1em;
+  background-color: currentColor;
+  -webkit-mask: var(--list-icon) center / contain no-repeat;
+  mask: var(--list-icon) center / contain no-repeat;
+}
+.list-yes li::before {
+  color: var(--accent);
+  --list-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4.5 12.75 6 6 9-13.5'/%3E%3C/svg%3E");
+}
+.list-no li::before {
+  color: var(--danger);
+  --list-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18 18 6M6 6l12 12'/%3E%3C/svg%3E");
+}

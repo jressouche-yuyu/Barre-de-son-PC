@@ -4,12 +4,14 @@
  * Chaque `seed` (slug, titre…) produit un dégradé + un motif d'égaliseur unique
  * mais cohérent avec l'identité du site. Purement décoratif (aria-hidden).
  */
+import { ICON_PATHS, type IconName } from '../lib/icons';
+
 interface Props {
   seed: string;
   /** Format : 'banner' (3:1, en-tête) ou 'thumb' (16:9, vignette de carte). */
   variant?: 'banner' | 'thumb';
-  /** Petit pictogramme optionnel affiché au centre. */
-  icon?: string;
+  /** Pictogramme optionnel affiché au centre (icône du jeu `src/lib/icons.ts`). */
+  icon?: IconName;
   class?: string;
 }
 const { seed, variant = 'banner', icon, class: className } = Astro.props;
@@ -81,15 +83,16 @@ const gid = `cv${h.toString(36)}`;
     }
     <rect width="1200" height="400" fill={`url(#${gid}v)`} />
     {icon && (
-      <text
-        x="600"
-        y="225"
-        font-size="150"
-        text-anchor="middle"
+      <g
+        transform="translate(525 125) scale(6.25)"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="1.25"
+        stroke-linecap="round"
+        stroke-linejoin="round"
         opacity="0.9"
-      >
-        {icon}
-      </text>
+        set:html={ICON_PATHS[icon]}
+      />
     )}
   </svg>
 </div>

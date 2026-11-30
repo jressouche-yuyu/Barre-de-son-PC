@@ -3,15 +3,18 @@
  * Encart d'enrichissement (« En bref », « À retenir »…).
  * Bloc scannable, bon pour le SEO (extraits) et le GEO (réponse citable).
  */
+import Icon from './Icon.astro';
+import type { IconName } from '../lib/icons';
+
 interface Props {
   title?: string;
-  icon?: string;
+  icon?: IconName;
 }
-const { title = 'En bref', icon = '⚡' } = Astro.props;
+const { title = 'En bref', icon = 'bolt' } = Astro.props;
 ---
 
 <aside class="callout">
-  <p class="callout-title"><span aria-hidden="true">{icon}</span> {title}</p>
+  <p class="callout-title"><Icon name={icon} size="1.15em" /> {title}</p>
   <div class="callout-body">
     <slot />
   </div>

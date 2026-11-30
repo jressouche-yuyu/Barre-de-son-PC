@@ -20,6 +20,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Callout from '../components/Callout.astro';
+import Icon from '../components/Icon.astro';
 import { SITE } from '../consts';
 import { breadcrumbSchema } from '../lib/schema';
 import { url } from '../lib/url';
@@ -55,7 +56,7 @@ const lastRevision = '7 septembre 2026';
       <p class="revision">Dernière mise à jour : {lastRevision}.</p>
     </header>
 
-    <Callout title="Page en cours de complétion" icon="⚠">
+    <Callout title="Page en cours de complétion" icon="exclamation-triangle">
       <p>
         Certaines informations ci-dessous portent la mention
         <strong>[À COMPLÉTER]</strong>. Ce sont soit des données d'identité que
@@ -78,7 +79,7 @@ const lastRevision = '7 septembre 2026';
           <dt>Responsable du traitement</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — identité et coordonnées postales du responsable de
               traitement, identiques à celles de l'éditeur dans les mentions
@@ -94,7 +95,7 @@ const lastRevision = '7 septembre 2026';
           <dt>Délégué à la protection des données</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — désigner un délégué à la protection des données
               (DPO) si l'éditeur y est tenu, ou indiquer qu'aucune désignation
@@ -185,7 +186,7 @@ const lastRevision = '7 septembre 2026';
               </td>
               <td>
                 <span class="todo"
-                  ><span class="todo-icon" aria-hidden="true">⚠</span><span
+                  ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                     class="sr-only">Information manquante :</span
                   > [À COMPLÉTER — durée de conservation des journaux de connexion
                   appliquée par l'hébergeur GitHub Pages, à recopier depuis sa
@@ -209,7 +210,7 @@ const lastRevision = '7 septembre 2026';
               </td>
               <td>
                 <span class="todo"
-                  ><span class="todo-icon" aria-hidden="true">⚠</span><span
+                  ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                     class="sr-only">Information manquante :</span
                   > [À COMPLÉTER — fournisseur de la boîte e-mail de contact et
                   durée de conservation des messages reçus, par exemple 12 mois
@@ -225,7 +226,7 @@ const lastRevision = '7 septembre 2026';
               </td>
               <td colspan="2">
                 <span class="todo"
-                  ><span class="todo-icon" aria-hidden="true">⚠</span><span
+                  ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                     class="sr-only">Information à confirmer :</span
                   > [À COMPLÉTER — confirmer la présence ou l'absence d'un outil de
                   mesure d'audience (Google Analytics, Matomo, Plausible…) :
@@ -241,7 +242,7 @@ const lastRevision = '7 septembre 2026';
               <td>Sans objet à ce jour.</td>
               <td colspan="2">
                 <span class="todo"
-                  ><span class="todo-icon" aria-hidden="true">⚠</span><span
+                  ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                     class="sr-only">Information à confirmer :</span
                   > [À COMPLÉTER — confirmer l'absence de régie publicitaire et de
                   cookie publicitaire tiers ; le site est monétisé par
@@ -275,7 +276,7 @@ const lastRevision = '7 septembre 2026';
             GitHub, Inc. (service GitHub Pages), qui traite les journaux
             techniques décrits ci-dessus en qualité de sous-traitant.
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information à confirmer :</span
               > [À COMPLÉTER — confirmer les données de journalisation réellement
               collectées par GitHub Pages et le cadre de transfert applicable,
@@ -287,7 +288,7 @@ const lastRevision = '7 septembre 2026';
           <dt>Messagerie électronique</dt>
           <dd>
             <span class="todo"
-              ><span class="todo-icon" aria-hidden="true">⚠</span><span
+              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
               > [À COMPLÉTER — nom du fournisseur de messagerie hébergeant
               l'adresse de contact, et son pays d'établissement]</span
@@ -313,7 +314,7 @@ const lastRevision = '7 septembre 2026';
       </p>
       <p>
         <span class="todo"
-          ><span class="todo-icon" aria-hidden="true">⚠</span><span
+          ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
             class="sr-only">Information à confirmer :</span
           > [À COMPLÉTER — préciser le mécanisme de transfert hors UE effectivement
           applicable à l'hébergeur et à la messagerie, tel qu'il figure dans
@@ -505,7 +506,7 @@ const lastRevision = '7 septembre 2026';
 
   /* Marqueur d'information manquante.
      L'information n'est JAMAIS portée par la couleur seule : crochets, libellé
-     « À COMPLÉTER », icône textuelle « ⚠ » et bordure épaisse. */
+     « À COMPLÉTER », pictogramme d'avertissement et bordure épaisse. */
   .todo {
     display: inline-block;
     background: var(--surface-2);
