@@ -764,7 +764,6 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'edifier-g1500',
     name: 'Edifier G1500',
-    amazonAsin: 'B0CHS3GJQ6',
     brand: 'Edifier',
     price: 119,
     currency: 'EUR',
@@ -813,7 +812,7 @@ const saisie: SoundbarInput[] = [
       ],
     },
     lastUpdated: '2026-06-14',
-    priceCheckedAt: '2026-11-30',
+    priceCheckedAt: '2026-09-07',
     availability: 'disponible',
     releaseYear: 2023,
   },
