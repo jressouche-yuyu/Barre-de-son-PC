@@ -205,6 +205,18 @@ li {
   background: var(--surface-2);
 }
 
+/* Bouton d'achat (lien d'affiliation) : #06231b sur --accent #25d0a4 = 8,4:1 */
+.btn-buy {
+  position: relative;
+  justify-content: center;
+  background: var(--accent);
+  color: #06231b;
+}
+
+.btn-buy:hover {
+  background: #2fe3b6;
+}
+
 /* Badges */
 .badge {
   display: inline-block;

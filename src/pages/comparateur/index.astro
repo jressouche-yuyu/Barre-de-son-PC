@@ -5,6 +5,8 @@ import PrixGamme from '../../components/PrixGamme.astro';
 import { soundbarsByScore, powerLabel } from '../../data/soundbars';
 import { breadcrumbSchema } from '../../lib/schema';
 import { url } from '../../lib/url';
+import { goUrl } from '../../lib/affiliate';
+import { AFFILIATE } from '../../consts';
 
 const all = soundbarsByScore();
 
@@ -102,7 +104,22 @@ const jsonLd = [breadcrumbSchema(crumbs)];
                 <td>{sb.hasSubwoofer ? 'Oui' : 'Non'}</td>
                 <td>{sb.hasRGB ? 'Oui' : 'Non'}</td>
                 <td>{sb.connectivity.join(', ')}</td>
-                <td><a class="btn btn-ghost" href={url(`/barres-de-son/${sb.slug}`)}>Test</a></td>
+                <td>
+                  <div class="cmp-actions">
+                    <a class="btn btn-ghost" href={url(`/barres-de-son/${sb.slug}`)}>Test</a>
+                    {AFFILIATE.enabled && (
+                      <a
+                        class="btn btn-buy"
+                        href={goUrl(sb.slug)}
+                        target="_blank"
+                        rel="sponsored nofollow noopener"
+                      >
+                        Amazon
+                        <span class="sr-only"> : voir l'offre pour {sb.name} (lien d'affiliation, s'ouvre dans un nouvel onglet)</span>
+                      </a>
+                    )}
+                  </div>
+                </td>
               </tr>
             ))
           }
@@ -200,6 +217,15 @@ const jsonLd = [breadcrumbSchema(crumbs)];
 </script>
 
 <style>
+  .cmp-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-width: 6.5rem;
+  }
+  .cmp-actions .btn {
+    justify-content: center;
+  }
   .page-cover {
     width: 100%;
     aspect-ratio: 16 / 9;

@@ -2,6 +2,8 @@
 import type { Soundbar } from '../data/types';
 import PrixGamme from './PrixGamme.astro';
 import { url } from '../lib/url';
+import { goUrl } from '../lib/affiliate';
+import { AFFILIATE } from '../consts';
 
 interface Props {
   soundbar: Soundbar;
@@ -37,7 +39,22 @@ const { soundbar: sb, rank } = Astro.props;
 
   <div class="sb-foot">
     <PrixGamme sb={sb} compact />
-    <a class="btn btn-ghost" href={url(`/barres-de-son/${sb.slug}`)}>Voir le test</a>
+    <div class="sb-actions">
+      <a class="btn btn-ghost" href={url(`/barres-de-son/${sb.slug}`)}>Voir le test</a>
+      {
+        AFFILIATE.enabled && (
+          <a
+            class="btn btn-buy"
+            href={goUrl(sb.slug)}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+          >
+            Voir l'offre sur Amazon
+            <span class="sr-only"> (lien d'affiliation, s'ouvre dans un nouvel onglet)</span>
+          </a>
+        )
+      }
+    </div>
   </div>
 </article>
 
@@ -111,8 +128,14 @@ const { soundbar: sb, rank } = Astro.props;
   .sb-tags li {
     margin: 0;
   }
+  .sb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
   .sb-foot {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: var(--space-3);
