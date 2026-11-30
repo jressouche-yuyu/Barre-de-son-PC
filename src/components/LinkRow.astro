@@ -1,0 +1,167 @@
+---
+/**
+ * Ligne de liste cliquable : miniature + titre + texte (+ méta) + flèche.
+ * Remplace les grilles de trois cartes identiques sur l'accueil (classements,
+ * guides, articles). Avec `featured`, la ligne devient un bloc « à la une » :
+ * grande image à gauche, texte et appel à l'action à droite.
+ *
+ * Toute la ligne est un seul lien : le titre (h3) en donne le nom accessible,
+ * l'image est décorative (le titre la décrit déjà) et la flèche est masquée aux
+ * lecteurs d'écran.
+ */
+import CoverArt from './CoverArt.astro';
+import Icon from './Icon.astro';
+import type { IconName } from '../lib/icons';
+import { url } from '../lib/url';
+
+interface Props {
+  href: string;
+  title: string;
+  text?: string;
+  /** Ligne de méta discrète (durée de lecture, date…). */
+  meta?: string;
+  /** Chemin d'image sous /public. Sans image : visuel génératif. */
+  image?: string;
+  /** Graine du visuel génératif (repli) et son icône. */
+  seed: string;
+  fallbackIcon?: IconName;
+  /** Petit libellé au-dessus du titre (mode « à la une »). */
+  eyebrow?: string;
+  /** Texte de l'appel à l'action (mode « à la une »). */
+  cta?: string;
+  featured?: boolean;
+}
+const { href, title, text, meta, image, seed, fallbackIcon = 'trophy', eyebrow, cta, featured = false } = Astro.props;
+---
+
+<a class:list={['row', { 'row-featured': featured }]} href={url(href)}>
+  <div class="row-media">
+    {
+      image ? (
+        <img src={url(image)} alt="" width="800" height="450" loading="lazy" />
+      ) : (
+        <CoverArt seed={seed} variant="thumb" icon={fallbackIcon} />
+      )
+    }
+  </div>
+  <div class="row-text">
+    {eyebrow && <span class="row-eyebrow">{eyebrow}</span>}
+    <h3 class="row-title">{title}</h3>
+    {text && <span class="row-desc">{text}</span>}
+    {meta && <span class="row-meta">{meta}</span>}
+    {featured && cta && <span class="btn row-cta">{cta}</span>}
+  </div>
+  {!featured && <Icon name="arrow-right" size="1.25em" class="row-arrow" />}
+</a>
+
+<style>
+  .row {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr auto;
+    gap: var(--space-4);
+    align-items: center;
+    padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    transition: background 0.15s ease;
+  }
+  .row:hover {
+    background: var(--surface-2);
+    text-decoration: none;
+  }
+  /* Le contour de focus est tracé à l'intérieur : la liste coupe ce qui dépasse. */
+  .row:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
+  }
+  .row-media {
+    display: block;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+  }
+  .row-media :global(img),
+  .row-media :global(.cover) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+  }
+  .row-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .row-title {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.3;
+  }
+  .row-desc {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .row-meta {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+  }
+  .row :global(.row-arrow) {
+    color: var(--accent);
+  }
+
+  /* Mode « à la une » : grand bloc image + texte. */
+  .row-featured {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .row-featured .row-media {
+    border-radius: 0;
+    aspect-ratio: 16 / 9;
+  }
+  .row-featured .row-text {
+    gap: var(--space-2);
+    padding: var(--space-6);
+  }
+  .row-featured .row-title {
+    font-size: clamp(1.3rem, 2.6vw, 1.6rem);
+  }
+  .row-featured .row-desc {
+    font-size: 1rem;
+  }
+  .row-eyebrow {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .row-cta {
+    align-self: flex-start;
+    margin-top: var(--space-3);
+  }
+
+  @media (min-width: 760px) {
+    .row {
+      grid-template-columns: 9rem 1fr auto;
+    }
+    .row-featured {
+      grid-template-columns: 1.1fr 1fr;
+    }
+    .row-featured .row-media {
+      aspect-ratio: auto;
+      height: 100%;
+      min-height: 15rem;
+    }
+    .row-featured .row-text {
+      justify-content: center;
+      padding: var(--space-8);
+    }
+  }
+</style>

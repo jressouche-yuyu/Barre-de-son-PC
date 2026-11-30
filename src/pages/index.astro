@@ -1,8 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import SoundbarCard from '../components/SoundbarCard.astro';
-import CoverArt from '../components/CoverArt.astro';
+import SoundbarFeature from '../components/SoundbarFeature.astro';
+import SoundbarCompact from '../components/SoundbarCompact.astro';
+import LinkRow from '../components/LinkRow.astro';
 import Faq from '../components/Faq.astro';
 import { availableSoundbarsByScore } from '../data/soundbars';
 import { rankings } from '../data/rankings';
@@ -14,6 +15,11 @@ import { url } from '../lib/url';
 // Le top de la page d'accueil est une RECOMMANDATION : on n'y met que des
 // produits qu'un lecteur peut effectivement acheter.
 const top = availableSoundbarsByScore().slice(0, 3);
+// Mise en page : le n°1 en grand, les deux suivants en cartes compactes.
+const [topFirst, ...topRest] = top;
+
+// Classements : le premier (général) à la une, les autres en liste.
+const [rankMain, ...rankOthers] = rankings;
 
 const latestPosts = (await getCollection('blog', (p) => !p.data.draft))
   .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
@@ -101,48 +107,62 @@ const jsonLd = [
 
   <section class="section container">
     <h2>Notre top 3 du moment</h2>
-    <div class="grid grid-3">
-      {top.map((sb, i) => <SoundbarCard soundbar={sb} rank={i + 1} />)}
+    <div class="top3">
+      {topFirst && <SoundbarFeature soundbar={topFirst} rank={1} />}
+      <div class="top3-side">
+        {topRest.map((sb, i) => <SoundbarCompact soundbar={sb} rank={i + 2} />)}
+      </div>
     </div>
   </section>
 
   <section class="section container">
     <h2>Classements par usage</h2>
-    <div class="grid grid-3">
+    <div class="stack">
       {
-        rankings.map((r) => (
-          <a class="link-card media-card" href={url(`/classements/${r.slug}`)}>
-            {
-              r.cover ? (
-                <img class="media-thumb" src={url(r.cover)} alt={r.coverAlt ?? r.title} width="800" height="450" loading="lazy" />
-              ) : (
-                <CoverArt seed={r.slug} variant="thumb" icon="trophy" />
-              )
-            }
-            <div class="media-body">
-              <h3>{r.title}</h3>
-              <p>{r.subtitle}</p>
-              <span class="link-card-cta">Voir le classement →</span>
-            </div>
-          </a>
-        ))
+        rankMain && (
+          <LinkRow
+            featured
+            href={`/classements/${rankMain.slug}`}
+            title={rankMain.title}
+            text={rankMain.subtitle}
+            image={rankMain.cover}
+            seed={rankMain.slug}
+            eyebrow="Notre classement de référence"
+            cta="Voir le classement"
+          />
+        )
       }
+      <ul class="rows">
+        {
+          rankOthers.map((r) => (
+            <li>
+              <LinkRow href={`/classements/${r.slug}`} title={r.title} text={r.subtitle} image={r.cover} seed={r.slug} />
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
   <section class="section container">
     <h2>Guides d'achat</h2>
-    <div class="grid grid-2">
+    <ul class="rows">
       {
         guides.map((g) => (
-          <a class="link-card" href={url(`/guides/${g.slug}`)}>
-            <h3>{g.title}</h3>
-            <p>{g.description}</p>
-            <span class="link-card-cta">Lire le guide →</span>
-          </a>
+          <li>
+            <LinkRow
+              href={`/guides/${g.slug}`}
+              title={g.title}
+              text={g.description}
+              meta={`${g.readingMinutes} min de lecture`}
+              image={g.cover}
+              seed={`guide-${g.slug}`}
+              fallbackIcon="book-open"
+            />
+          </li>
         ))
       }
-    </div>
+    </ul>
   </section>
 
   <section class="section container">
@@ -150,16 +170,40 @@ const jsonLd = [
       <h2>Derniers articles</h2>
       <a class="see-all" href={url('/blog')}>Tout le blog →</a>
     </div>
-    <div class="grid grid-3">
+    <div class="stack">
       {
-        latestPosts.map((post) => (
-          <a class="link-card" href={url(`/blog/${post.id}`)}>
-            <h3>{post.data.title}</h3>
-            <p>{post.data.description}</p>
-            <span class="link-card-cta">Lire l'article →</span>
-          </a>
-        ))
+        latestPosts[0] && (
+          <LinkRow
+            featured
+            href={`/blog/${latestPosts[0].id}`}
+            title={latestPosts[0].data.title}
+            text={latestPosts[0].data.description}
+            meta={`${latestPosts[0].data.readingMinutes} min de lecture`}
+            image={latestPosts[0].data.cover}
+            seed={`blog-${latestPosts[0].id}`}
+            fallbackIcon="book-open"
+            eyebrow="Dernier article"
+            cta="Lire l'article"
+          />
+        )
       }
+      <ul class="rows">
+        {
+          latestPosts.slice(1).map((post) => (
+            <li>
+              <LinkRow
+                href={`/blog/${post.id}`}
+                title={post.data.title}
+                text={post.data.description}
+                meta={`${post.data.readingMinutes} min de lecture`}
+                image={post.data.cover}
+                seed={`blog-${post.id}`}
+                fallbackIcon="book-open"
+              />
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
@@ -239,48 +283,45 @@ const jsonLd = [
     margin-top: var(--space-6);
   }
 
-  .link-card {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    background: var(--surface);
+  /* Top 3 : le n°1 en grand, les deux suivants empilés à côté. */
+  .top3 {
+    display: grid;
+    gap: var(--space-6);
+  }
+  .top3-side {
+    display: grid;
+    gap: var(--space-6);
+    align-content: start;
+  }
+  @media (min-width: 900px) {
+    .top3 {
+      grid-template-columns: 1.3fr 1fr;
+      align-items: stretch;
+    }
+    .top3-side {
+      grid-template-rows: 1fr 1fr;
+    }
+  }
+
+  /* Un bloc à la une, puis une liste de lignes. */
+  .stack {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .rows {
+    list-style: none;
+    margin: 0;
+    padding: 0;
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: var(--space-6);
-    color: var(--text);
-    height: 100%;
-  }
-  .link-card:hover {
-    border-color: var(--primary);
-    text-decoration: none;
-  }
-  .media-card {
-    padding: 0;
     overflow: hidden;
   }
-  .media-thumb {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    display: block;
-  }
-  .media-body {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    padding: var(--space-6);
-  }
-  .link-card h3 {
+  .rows li {
     margin: 0;
+    border-top: 1px solid var(--border);
   }
-  .link-card p {
-    color: var(--text-muted);
-    margin: 0;
-  }
-  .link-card-cta {
-    margin-top: auto;
-    color: var(--primary);
-    font-weight: 600;
+  .rows li:first-child {
+    border-top: 0;
   }
   .section-head {
     display: flex;

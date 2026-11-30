@@ -1,0 +1,146 @@
+---
+/**
+ * Carte « à la une » : le n°1 d'un top, en grand (image large, texte, étiquettes,
+ * gamme de prix et boutons). Utilisée sur l'accueil à côté de deux
+ * `SoundbarCompact`. Même contenu et mêmes règles que `SoundbarCard` : le bouton
+ * d'achat passe par `isBuyable()`, la gamme par `PrixGamme`.
+ */
+import type { Soundbar } from '../data/types';
+import PrixGamme from './PrixGamme.astro';
+import { url } from '../lib/url';
+import { goUrl, isBuyable } from '../lib/affiliate';
+import { AFFILIATE } from '../consts';
+
+interface Props {
+  soundbar: Soundbar;
+  rank?: number;
+}
+const { soundbar: sb, rank } = Astro.props;
+---
+
+<article class="sb-feature">
+  <a class="sf-image-link" href={url(`/barres-de-son/${sb.slug}`)} tabindex="-1" aria-hidden="true">
+    <img class="sf-image" src={url(sb.image)} alt={sb.imageAlt} width="800" height="500" loading="lazy" />
+  </a>
+  <div class="sf-body">
+    <div class="sf-head">
+      {rank && <span class="sf-rank" aria-label={`Classé numéro ${rank}`}>#{rank}</span>}
+      <span class="sf-brand">{sb.brand}</span>
+      <span class="sf-score score">{sb.score.toFixed(1)}<small>/10</small></span>
+    </div>
+    <h3 class="sf-name">
+      <a href={url(`/barres-de-son/${sb.slug}`)}>{sb.name}</a>
+    </h3>
+    <p class="sf-verdict">{sb.verdict}</p>
+    <ul class="sf-tags">
+      {sb.hasSubwoofer && <li class="badge">Caisson inclus</li>}
+      {sb.hasRGB && <li class="badge">RGB</li>}
+      {sb.hasMicrophone && <li class="badge">Micro</li>}
+      {sb.connectivity.slice(0, 3).map((c) => <li class="badge">{c}</li>)}
+    </ul>
+    <div class="sf-foot">
+      <PrixGamme sb={sb} compact />
+      <div class="sf-actions">
+        <a class="btn btn-ghost" href={url(`/barres-de-son/${sb.slug}`)}>Voir le test</a>
+        {
+          AFFILIATE.enabled && isBuyable(sb) && (
+            <a class="btn btn-buy" href={goUrl(sb.slug)} target="_blank" rel="sponsored nofollow noopener">
+              Voir l'offre sur Amazon
+              <span class="sr-only"> (lien d'affiliation, s'ouvre dans un nouvel onglet)</span>
+            </a>
+          )
+        }
+      </div>
+    </div>
+  </div>
+</article>
+
+<style>
+  .sb-feature {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    height: 100%;
+  }
+  .sf-image-link {
+    display: block;
+  }
+  .sf-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+  }
+  .sf-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-6);
+    flex: 1;
+  }
+  .sf-head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  .sf-rank {
+    font-weight: 800;
+    border: 1px solid var(--field);
+    border-radius: var(--radius-sm);
+    padding: 0.1rem 0.55rem;
+  }
+  .sf-brand {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+  .sf-score {
+    margin-left: auto;
+    font-size: 1.6rem;
+    color: var(--accent);
+  }
+  .sf-score small {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .sf-name {
+    margin: 0;
+    font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  }
+  .sf-name a {
+    color: var(--text);
+  }
+  .sf-verdict {
+    margin: 0;
+    color: var(--text);
+  }
+  .sf-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .sf-tags li {
+    margin: 0;
+  }
+  .sf-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-top: auto;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border);
+  }
+  .sf-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+</style>

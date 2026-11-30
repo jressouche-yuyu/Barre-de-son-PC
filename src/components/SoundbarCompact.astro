@@ -1,0 +1,132 @@
+---
+/**
+ * Carte compacte horizontale (image à gauche, texte à droite) : les rangs 2 et 3
+ * d'un top, à côté d'un `SoundbarFeature`. Pas de gamme de prix ici (la fiche et
+ * la carte « à la une » la portent) ; le bouton d'achat passe par `isBuyable()`.
+ * Pas de bouton « Voir le test » : le titre mène déjà à la fiche, et un seul bouton
+ * garde la carte assez basse pour que l'image reste lisible.
+ */
+import type { Soundbar } from '../data/types';
+import { url } from '../lib/url';
+import { goUrl, isBuyable } from '../lib/affiliate';
+import { AFFILIATE } from '../consts';
+
+interface Props {
+  soundbar: Soundbar;
+  rank?: number;
+}
+const { soundbar: sb, rank } = Astro.props;
+---
+
+<article class="sb-compact">
+  <a class="sc-image-link" href={url(`/barres-de-son/${sb.slug}`)} tabindex="-1" aria-hidden="true">
+    <img class="sc-image" src={url(sb.image)} alt={sb.imageAlt} width="800" height="500" loading="lazy" />
+  </a>
+  <div class="sc-body">
+    <div class="sc-head">
+      {rank && <span class="sc-rank" aria-label={`Classé numéro ${rank}`}>#{rank}</span>}
+      <span class="sc-score score">{sb.score.toFixed(1)}<small>/10</small></span>
+    </div>
+    <h3 class="sc-name">
+      <a href={url(`/barres-de-son/${sb.slug}`)}>{sb.name}</a>
+    </h3>
+    <p class="sc-verdict">{sb.verdict}</p>
+    <div class="sc-actions">
+      {
+        AFFILIATE.enabled && isBuyable(sb) && (
+          <a class="btn btn-buy" href={goUrl(sb.slug)} target="_blank" rel="sponsored nofollow noopener">
+            Voir l'offre sur Amazon
+            <span class="sr-only"> (lien d'affiliation, s'ouvre dans un nouvel onglet)</span>
+          </a>
+        )
+      }
+    </div>
+  </div>
+</article>
+
+<style>
+  .sb-compact {
+    display: grid;
+    grid-template-columns: 1fr;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .sc-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+  }
+  .sc-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-4);
+  }
+  .sc-head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  .sc-rank {
+    font-weight: 800;
+    font-size: 0.95rem;
+    border: 1px solid var(--field);
+    border-radius: var(--radius-sm);
+    padding: 0.05rem 0.5rem;
+  }
+  .sc-score {
+    margin-left: auto;
+    font-size: 1.3rem;
+    color: var(--accent);
+  }
+  .sc-score small {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .sc-name {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+  .sc-name a {
+    color: var(--text);
+  }
+  .sc-verdict {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .sc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-1);
+  }
+  .sc-actions :global(.btn) {
+    padding: var(--space-2) var(--space-4);
+    font-size: 0.92rem;
+  }
+
+  /* Écrans moyens et larges : image à gauche, texte à droite. */
+  @media (min-width: 640px) {
+    .sb-compact {
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    }
+    .sc-image-link {
+      display: block;
+      height: 100%;
+    }
+    .sc-image {
+      height: 100%;
+      aspect-ratio: auto;
+    }
+  }
+</style>
