@@ -85,6 +85,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'razer-leviathan-v2',
     name: 'Razer Leviathan V2',
+    amazonAsin: 'B09MMF7DLH',
     brand: 'Razer',
     price: 249,
     currency: 'EUR',
@@ -215,6 +216,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'creative-sound-blaster-katana-v2x',
     name: 'Creative Sound Blaster Katana V2X',
+    amazonAsin: 'B0BDL3GBPF',
     brand: 'Creative',
     price: 269,
     currency: 'EUR',
@@ -282,6 +284,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'razer-leviathan-v2-x',
     name: 'Razer Leviathan V2 X',
+    amazonAsin: 'B0B42YNZ7R',
     brand: 'Razer',
     price: 109,
     currency: 'EUR',
@@ -409,6 +412,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'creative-sound-blaster-gs3',
     name: 'Creative Sound Blaster GS3',
+    amazonAsin: 'B0CW91X1BZ',
     brand: 'Creative',
     price: 49,
     currency: 'EUR',
@@ -469,6 +473,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'creative-stage-air-v2',
     name: 'Creative Stage Air V2',
+    amazonAsin: 'B0B28MG2SL',
     brand: 'Creative',
     price: 50,
     currency: 'EUR',
@@ -525,6 +530,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'creative-stage-360',
     name: 'Creative Stage 360',
+    amazonAsin: 'B095HB17XC',
     brand: 'Creative',
     price: 189,
     currency: 'EUR',
@@ -586,6 +592,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'logitech-z407',
     name: 'Logitech Z407',
+    amazonAsin: 'B07W6JDL3Z',
     brand: 'Logitech',
     price: 105,
     currency: 'EUR',
@@ -704,6 +711,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'trust-gxt-620-axon',
     name: 'Trust GXT 620 Axon',
+    amazonAsin: 'B09GFW6SK2',
     brand: 'Trust',
     price: 30,
     currency: 'EUR',
@@ -756,6 +764,7 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'edifier-g1500',
     name: 'Edifier G1500',
+    amazonAsin: 'B0CHS3GJQ6',
     brand: 'Edifier',
     price: 119,
     currency: 'EUR',
