@@ -675,7 +675,7 @@ const saisie: SoundbarInput[] = [
     hasRGB: true,
     dimensionsCm: { width: 48.5, height: 7, depth: 8 },
     image: '/images/products/edifier-mg300.webp',
-    imageAlt: 'Barre de son compacte Edifier MG300 avec RGB et micro intégré',
+    imageAlt: 'Barre de son compacte Edifier MG300 noire à grille hexagonale et filets dorés',
     tutorial: {
       intro:
         'Branchement USB plug-and-play ; le micro intégré est reconnu par Windows pour la visio.',
