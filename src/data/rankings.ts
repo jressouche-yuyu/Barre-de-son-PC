@@ -239,6 +239,8 @@ export const rankings: Ranking[] = [
     slug: 'meilleures-enceintes-pc-gaming',
     title: 'Les meilleures enceintes PC pour le gaming (kits 2.0 et 2.1)',
     subtitle: 'Des enceintes de bureau à éclairage RVB, avec ou sans caisson',
+    cover: '/images/rankings/meilleures-enceintes-pc-gaming.webp',
+    coverAlt: 'Bureau de joueur avec deux enceintes de chaque côté de l’écran et un caisson de basses, entourés d’ondes sonores bleues et vertes',
     metaDescription:
       `Comparatif des meilleures enceintes PC gaming : kits 2.1 avec caisson et paires 2.0 pour le bureau, éclairage RVB, USB et Bluetooth. Sélection ${annee()}.`,
     intro:
