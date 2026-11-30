@@ -7,10 +7,11 @@
  * nofollow` et le chemin /go/ est bloqué dans robots.txt + exclu du sitemap.
  */
 import { soundbars } from '../../data/soundbars';
-import { amazonUrl } from '../../lib/affiliate';
+import { amazonUrl, isBuyable } from '../../lib/affiliate';
 
 export function getStaticPaths() {
-  return soundbars.map((sb) => ({
+  // Pas de page de redirection pour un produit arrêté : plus aucun lien marchand.
+  return soundbars.filter(isBuyable).map((sb) => ({
     params: { slug: sb.slug },
     props: { sb },
   }));

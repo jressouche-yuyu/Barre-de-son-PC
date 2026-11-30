@@ -16,7 +16,7 @@ import {
   howToSchema,
 } from '../../lib/schema';
 import { url } from '../../lib/url';
-import { goUrl } from '../../lib/affiliate';
+import { goUrl, isBuyable } from '../../lib/affiliate';
 import { AFFILIATE } from '../../consts';
 
 export function getStaticPaths() {
@@ -228,7 +228,7 @@ const jsonLd = [
           <div class="buybox-buy">
             <PrixGamme sb={sb} />
             {
-              AFFILIATE.enabled && (
+              AFFILIATE.enabled && isBuyable(sb) && (
                 <a
                   class="btn buy-btn"
                   href={goUrl(sb.slug)}
@@ -237,6 +237,13 @@ const jsonLd = [
                 >
                   Voir le prix sur Amazon
                 </a>
+              )
+            }
+            {
+              !isBuyable(sb) && (
+                <p class="buy-stopped">
+                  Ce modèle n'est plus commercialisé : nous n'affichons plus de lien d'achat.
+                </p>
               )
             }
           </div>
@@ -552,6 +559,11 @@ const jsonLd = [
   }
   .buy-btn:hover {
     background: #2fe3b6;
+  }
+  .buy-stopped {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
   }
   .fit-check,
   .notice,

@@ -17,7 +17,7 @@ ailleurs n'est pas publiée, c'est un échec.
 maillage de `news.config.mjs` présentes dans `dist/`, six pages de conformité, `llms.txt` et
 son lien `/methodologie/`, gamme de prix datée sur les 13 fiches, aucun schéma `Offer` à prix
 figé, `rel="sponsored nofollow"` sur tout lien marchand, `Disallow: /go/` dans `robots.txt`,
-`noindex` sur les 13 pages `/go/`, absence de ces pages des sitemaps, aucune revendication de
+`noindex` sur toutes les pages `/go/` (une par produit encore commercialisé), absence de ces pages des sitemaps, aucune revendication de
 test physique, mention d'affiliation reliée sur les 52 pages éditoriales, page d'archive des 2
 éditions de la sélection du mois, canonique de l'édition courante, non-dérive des archives,
 aucun millésime périmé dans les `title`, et **« Aucun classement ne place un produit
@@ -211,7 +211,7 @@ tout article modifié, et n'écris jamais une année en dur ailleurs que dans un
 
 ## Étape 4 — Forme des destinations `/go/`
 
-Les 13 pages `/go/` encodent la destination Amazon en base64, coupée sur plusieurs lignes
+Les pages `/go/` (une par produit encore commercialisé) encodent la destination Amazon en base64, coupée sur plusieurs lignes
 par le formateur HTML : le décodage doit retirer les blancs avant `Buffer.from`.
 
 ```bash
@@ -238,8 +238,11 @@ console.log(`\n${dirs.length - ko}/${dirs.length} destinations /go/ conformes.`)
 EOF
 ```
 
-Référence mesurée : **13/13 conformes**. Aucun produit du catalogue n'a d'ASIN, donc toutes
-les destinations sont des recherches `amazon.fr/s?k=<nom>&tag=jrgrowth-21` — c'est normal.
+Référence mesurée le 30/11/2026 : **12/12 conformes**. Un produit en `fin-de-commercialisation`
+n'a **volontairement plus de page `/go/`** (plus aucun lien marchand, règle de Jonas) : le
+nombre de pages est donc celui des produits encore commercialisés, pas 13. Neuf produits ont un
+`amazonAsin` (destination `amazon.fr/dp/<ASIN>?tag=jrgrowth-21`), les autres restent des
+recherches `amazon.fr/s?k=<nom>&tag=jrgrowth-21` — c'est normal.
 Toute ligne `KO` a sa cause dans `src/data/soundbars.ts`, `src/lib/affiliate.ts` ou
 `src/consts.ts`, tous **hors périmètre R4** : ouvre une issue, ne corrige pas. Et **ne
 visite jamais amazon.fr** — le contrôle porte sur la forme de l'URL, pas sur ce qu'elle
@@ -328,7 +331,7 @@ sans correction est un fonctionnement **normal**, pas un échec.
 ```bash
 [ -f scripts/liens-journal.md ] || printf '# Journal R4 — santé des liens\n\n' > scripts/liens-journal.md
 printf -- '- %s — liens internes : %s / sources : %s / go : %s / pilier : %s / issues : %s\n' \
-  "$(date -u +%Y-%m-%d)" "<n/n résolus>" "<n testées, n en 404>" "<13/13>" "<slug traité ou ->" "<numéros ou aucune>" \
+  "$(date -u +%Y-%m-%d)" "<n/n résolus>" "<n testées, n en 404>" "<n/n go>" "<slug traité ou ->" "<numéros ou aucune>" \
   >> scripts/liens-journal.md
 tail -3 scripts/liens-journal.md
 ```
@@ -399,7 +402,7 @@ collision avec R3 : dis-le dans l'issue.
    `fin-de-commercialisation` reste valide : la page est servie et porte `availability` +
    `alternative`. Ne réécris pas ce lien vers l'alternative.
 7. **Orthographe des entités strictement identique partout** — au caractère près par rapport
-   à `scripts/faits-produits.md`, ancres comprises ; l'étape 4 le contrôle sur les 13 `/go/`.
+   à `scripts/faits-produits.md`, ancres comprises ; l'étape 4 le contrôle sur les `/go/` existants.
 8. **Une routine qui échoue le dit.** Issue GitHub, jamais d'échec silencieux : étape 0 avant
    tout travail, étape 7 pour le reste, journal à l'étape 8 même quand rien n'a changé.
 9. **Zéro Pull Request, zéro branche, zéro demande de validation.** Commit direct sur `main`,

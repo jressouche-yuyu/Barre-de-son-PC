@@ -5,7 +5,7 @@ import PrixGamme from '../../components/PrixGamme.astro';
 import { soundbarsByScore, powerLabel } from '../../data/soundbars';
 import { breadcrumbSchema } from '../../lib/schema';
 import { url } from '../../lib/url';
-import { goUrl } from '../../lib/affiliate';
+import { goUrl, isBuyable } from '../../lib/affiliate';
 import { AFFILIATE } from '../../consts';
 
 const all = soundbarsByScore();
@@ -107,7 +107,7 @@ const jsonLd = [breadcrumbSchema(crumbs)];
                 <td>
                   <div class="cmp-actions">
                     <a class="btn btn-ghost" href={url(`/barres-de-son/${sb.slug}`)}>Test</a>
-                    {AFFILIATE.enabled && (
+                    {AFFILIATE.enabled && isBuyable(sb) && (
                       <a
                         class="btn btn-buy"
                         href={goUrl(sb.slug)}

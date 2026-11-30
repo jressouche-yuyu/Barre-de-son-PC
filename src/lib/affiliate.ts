@@ -38,3 +38,13 @@ export function amazonUrl(sb: Pick<Soundbar, 'name' | 'amazonAsin'>): string {
 export function goUrl(slug: string): string {
   return url(`/go/${slug}`);
 }
+
+/**
+ * Un produit en « fin de commercialisation » reste dans le catalogue (on garde
+ * l'historique des barres de son) mais n'a plus aucun lien marchand : ni bouton
+ * d'achat, ni page /go/. Toute vue qui affiche un bouton d'achat doit passer par
+ * cette fonction.
+ */
+export function isBuyable(sb: Pick<Soundbar, 'availability'>): boolean {
+  return sb.availability !== 'fin-de-commercialisation';
+}

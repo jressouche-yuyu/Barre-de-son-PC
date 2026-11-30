@@ -66,6 +66,15 @@ routine : elle tient même si la routine de relevé tombe en panne. Le schéma P
 **Aucun montant en euros dans le corps d'un texte** — `scripts/news-check.mjs` refuse
 l'article.
 
+## RÈGLE PRODUITS ARRÊTÉS — on garde l'historique, on coupe le lien marchand
+
+Un produit qui n'est plus commercialisé n'est **jamais supprimé** : on garde sa fiche, ses
+notes et son rang dans les classements (historique des barres de son). On passe son champ
+`availability` à `'fin-de-commercialisation'` : la fiche affiche alors l'encart « Modèle en
+fin de commercialisation », et **plus aucun lien marchand n'existe** — ni bouton d'achat
+(cartes, tableaux, comparateur, fiche), ni page `/go/<slug>/`. Tout nouveau bouton d'achat
+doit passer par `isBuyable()` (`src/lib/affiliate.ts`).
+
 ## RÈGLE NOTATION — la note est calculée, pas saisie
 
 `Soundbar.score` n'existe pas dans les données saisies : il est **calculé** à l'export de
