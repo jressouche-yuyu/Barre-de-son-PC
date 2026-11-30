@@ -32,7 +32,7 @@ export const brands: BrandInfo[] = [
     logo: '/images/brands/logos/razer.png',
     logoBg: 'dark',
     intro:
-      'Razer décline sa gamme Leviathan pensée pour le gaming sur PC : son immersif (THX Spatial, audio 3D à suivi de tête), éclairage Chroma RGB et caissons de basses efficaces. Du modèle compact USB-C au modèle premium, c\'est la référence des setups joueurs.',
+      'Razer décline sa gamme Leviathan pensée pour le gaming sur PC : son immersif (THX Spatial, audio 3D à suivi de tête), éclairage Chroma RGB et caissons de basses efficaces. Du modèle compact USB-C au modèle premium, c\'est la référence des setups joueurs. Les enceintes Nommo V2, avec THX Spatial Audio, étendent cette approche aux kits 2.1 de bureau.',
   },
   {
     name: 'Creative',
@@ -42,7 +42,7 @@ export const brands: BrandInfo[] = [
     accent: '#F5821F',
     logo: '/images/brands/logos/creative.png',
     intro:
-      'Pionnier de l\'audio PC avec la marque Sound Blaster, Creative couvre tous les besoins : barres compactes en USB-C, combos avec caisson, traitement Super X-Fi et connectique très complète (HDMI ARC, optique, Bluetooth), à des tarifs variés.',
+      'Pionnier de l\'audio PC avec la marque Sound Blaster, Creative couvre tous les besoins : barres compactes en USB-C, combos avec caisson, traitement Super X-Fi et connectique très complète (HDMI ARC, optique, Bluetooth), à des tarifs variés. La Stage Pro (barre 2.1 avec HDMI ARC) et la Sound Blaster GS5 (barre RVB compacte) complètent la gamme.',
   },
   {
     name: 'Edifier',
@@ -62,7 +62,7 @@ export const brands: BrandInfo[] = [
     accent: '#00B8FC',
     logo: '/images/brands/logos/logitech.png',
     intro:
-      'Logitech propose des solutions audio de bureau accessibles et fiables, comme le kit 2.1 Z407 à la molette de contrôle sans fil et aux basses généreuses — une alternative pratique à la barre de son classique.',
+      'Logitech propose des solutions audio de bureau accessibles et fiables, comme le kit 2.1 Z407 à la molette de contrôle sans fil et aux basses généreuses — une alternative pratique à la barre de son classique. Le G560, un kit 2.1 de 120 W RMS à éclairage LIGHTSYNC, en est la version gaming.',
   },
   {
     name: 'Trust',

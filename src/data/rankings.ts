@@ -21,6 +21,7 @@ export const rankings: Ranking[] = [
       { soundbar: 'creative-sound-blaster-katana-v2', why: 'La plus puissante et polyvalente, connectique exemplaire.' },
       { soundbar: 'razer-leviathan-v2', why: 'Le meilleur équilibre immersion / prix pour un bureau gaming.' },
       { soundbar: 'creative-sound-blaster-katana-v2x', why: 'La polyvalence Katana en plus compact et abordable.' },
+      { soundbar: 'creative-stage-pro', why: 'Barre 2.1 récente de Creative (caisson, HDMI ARC, USB, Bluetooth 5.3) : notre alternative disponible à la Stage V2, arrêtée.' },
       { soundbar: 'razer-leviathan-v2-pro', why: 'Techniquement la plus impressionnante du marché PC, mais Razer ne la distribue plus en France : à ne considérer qu\'en stock résiduel.' },
       { soundbar: 'creative-stage-v2', why: 'Creative ne la commercialise plus : conservée ici pour la comparaison, plus comme recommandation d\'achat.' },
     ],
@@ -33,7 +34,7 @@ export const rankings: Ranking[] = [
       {
         question: 'Faut-il un caisson de basses pour une barre de son PC ?',
         answer:
-          'Pour le jeu et les films, un caisson dédié (Leviathan V2, Katana V2, Stage V2) apporte un impact physique appréciable. Pour la bureautique et un petit bureau, une barre compacte sans caisson comme la Razer Leviathan V2 X ou la Creative GS3 suffit.',
+          'Pour le jeu et les films, un caisson dédié (Leviathan V2, Katana V2, Stage Pro) apporte un impact physique appréciable. Pour la bureautique et un petit bureau, une barre compacte sans caisson comme la Razer Leviathan V2 X ou la Creative GS3 suffit.',
       },
       {
         question: 'Comment se branche une barre de son sur un PC ?',
@@ -41,7 +42,7 @@ export const rankings: Ranking[] = [
           'La plupart des modèles récents se branchent en USB-C : un seul câble gère l\'audio numérique et, sur les modèles compacts, l\'alimentation. Le Bluetooth dépanne pour le smartphone, et certaines barres ajoutent jack, optique ou HDMI ARC pour la TV et les consoles.',
       },
     ],
-    lastUpdated: '2026-10-15',
+    lastUpdated: '2026-11-30',
   },
   {
     slug: 'meilleures-barres-de-son-pc-gaming',
@@ -57,21 +58,27 @@ export const rankings: Ranking[] = [
       { soundbar: 'razer-leviathan-v2', why: 'Caisson efficace, THX Spatial et RGB Chroma 18 zones.' },
       { soundbar: 'creative-sound-blaster-katana-v2', why: 'Puissance tri-amplifiée et Super X-Fi pour le jeu et les films.' },
       { soundbar: 'razer-leviathan-v2-x', why: 'L\'option RGB compacte la plus accessible en USB-C.' },
+      { soundbar: 'creative-sound-blaster-gs5', why: 'Barre RVB de 51 cm branchée en USB-C, avec télécommande et sortie casque, sans caisson.' },
       { soundbar: 'razer-leviathan-v2-pro', why: 'Techniquement la plus impressionnante du marché PC, mais Razer ne la distribue plus en France : à ne considérer qu\'en stock résiduel.' },
     ],
     faq: [
       {
         question: 'Quelle barre de son gaming choisir pour du RGB ?',
         answer:
-          'Les Razer Leviathan V2 et V2 Pro intègrent l\'éclairage Chroma synchronisable (18 et 14 zones). La Razer Leviathan V2 X propose du RGB compact à moins de 100 €, et la Creative GS3 ajoute aussi un éclairage d\'ambiance.',
+          'Les Razer Leviathan V2 et V2 Pro intègrent l\'éclairage Chroma synchronisable (18 et 14 zones). La Razer Leviathan V2 X propose du RGB compact à moins de 100 €, la Creative GS3 ajoute aussi un éclairage d\'ambiance, et la Creative Sound Blaster GS5 propose un éclairage RVB sous la barre.',
       },
       {
         question: 'Le son 3D vaut-il le surcoût pour le jeu ?',
         answer:
           'Le suivi de tête de la Leviathan V2 Pro améliore réellement le repérage spatial en jeu solo. En multijoueur compétitif, un bon casque reste souvent préférable pour la précision et le chat vocal.',
       },
+      {
+        question: 'Des enceintes gaming 2.1 sont-elles une alternative à une barre de son ?',
+        answer:
+          'Oui, si le bureau est assez large : des enceintes comme le Razer Nommo V2 (THX Spatial Audio) ou le Logitech G560 (120 W RMS annoncés, éclairage LIGHTSYNC) offrent une vraie scène stéréo et un caisson, au prix d\'un encombrement plus important. Notre classement des enceintes PC pour le gaming les compare.',
+      },
     ],
-    lastUpdated: '2026-09-07',
+    lastUpdated: '2026-11-30',
   },
   {
     slug: 'meilleures-barres-de-son-pc-pas-cheres',
@@ -85,23 +92,25 @@ export const rankings: Ranking[] = [
       'Améliorer le son de son PC ne coûte pas forcément cher. Sous la barre des 120 €, on trouve un combo barre + caisson complet, des barres compactes RGB et des modèles nomades idéaux pour remplacer les haut-parleurs intégrés d\'un moniteur ou d\'un laptop. Voici les meilleurs choix à petit prix.',
     items: [
       { soundbar: 'razer-leviathan-v2-x', why: 'Barre gaming compacte USB-C avec RGB, la plus abordable des Razer.' },
+      { soundbar: 'creative-stage-pro', why: 'Le seul combo barre + caisson du classement, avec HDMI ARC : notre alternative disponible à la Stage V2, arrêtée.' },
       { soundbar: 'creative-sound-blaster-gs3', why: 'Mini-barre RGB avec SuperWide et prise casque, la plus compacte du classement.' },
       { soundbar: 'creative-stage-air-v2', why: 'Barre nomade sur batterie pour les petits espaces.' },
+      { soundbar: 'creative-sound-blaster-gs5', why: 'Barre RVB de 51 cm en USB-C avec sortie casque et télécommande : plus large et plus puissante que la GS3.' },
       { soundbar: 'creative-stage-v2', why: 'Creative ne la commercialise plus : conservée ici pour la comparaison, plus comme recommandation d\'achat.' },
     ],
     faq: [
       {
         question: 'Quelle barre de son PC à moins de 120 € choisir ?',
         answer:
-          'La Razer Leviathan V2 X est notre meilleur choix gaming compact dans ce segment : un seul câble USB-C, RGB sur 14 zones et seulement 40 cm de large. La Creative Sound Blaster GS3 ajoute une prise casque pratique et SuperWide pour la musique et la bureautique. La Creative Stage Air V2 se distingue par sa batterie intégrée pour les petits espaces.',
+          'La Razer Leviathan V2 X est notre meilleur choix gaming compact dans ce segment : un seul câble USB-C, RGB sur 14 zones et seulement 40 cm de large. La Creative Sound Blaster GS3 ajoute une prise casque pratique et SuperWide pour la musique et la bureautique. La Creative Stage Air V2 se distingue par sa batterie intégrée pour les petits espaces. Pour un vrai combo barre + caisson, la Creative Stage Pro est la seule du classement.',
       },
       {
         question: 'Une barre de son à petit prix en vaut-elle la peine ?',
         answer:
-          'Oui : face aux haut-parleurs intégrés d\'un moniteur ou d\'un PC portable, un modèle comme la Creative Stage V2 ou la Razer Leviathan V2 X apporte un gain de clarté et de basses immédiatement perceptible.',
+          'Oui : face aux haut-parleurs intégrés d\'un moniteur ou d\'un PC portable, un modèle comme la Creative Stage Pro ou la Razer Leviathan V2 X apporte un gain de clarté et de basses immédiatement perceptible.',
       },
     ],
-    lastUpdated: '2026-10-15',
+    lastUpdated: '2026-11-30',
   },
   {
     slug: 'meilleures-barres-de-son-pc-compactes',
@@ -146,13 +155,15 @@ export const rankings: Ranking[] = [
     items: [
       { soundbar: 'creative-sound-blaster-katana-v2', why: 'Connectique exemplaire et puissance pour tous les usages.' },
       { soundbar: 'creative-sound-blaster-katana-v2x', why: 'La même polyvalence, plus compacte et abordable.' },
+      { soundbar: 'creative-stage-pro', why: 'HDMI ARC, optique, USB et Bluetooth 5.3, avec un caisson : la polyvalence Creative la plus récente.' },
+      { soundbar: 'creative-sound-blaster-gs5', why: 'USB-C, optique, jack et Bluetooth 5.3 : elle se branche aussi à une TV par l\'optique, mais n\'a pas d\'HDMI ARC.' },
       { soundbar: 'creative-stage-v2', why: 'Creative ne la commercialise plus : conservée ici pour la comparaison, plus comme recommandation d\'achat.' },
     ],
     faq: [
       {
         question: 'Quelle barre de son pour brancher PC, console et TV ?',
         answer:
-          'La Creative Sound Blaster Katana V2 est la plus polyvalente : USB-C pour le PC, HDMI ARC et optique pour la TV et les consoles, Bluetooth pour le mobile. La Katana V2X offre la même connectique en plus compact.',
+          'La Creative Sound Blaster Katana V2 est la plus polyvalente : USB-C pour le PC, HDMI ARC et optique pour la TV et les consoles, Bluetooth pour le mobile. La Katana V2X offre la même connectique en plus compact. La Creative Stage Pro ajoute un caisson, avec HDMI ARC, optique et USB.',
       },
       {
         question: 'À quoi sert l\'HDMI ARC sur une barre de son PC ?',
@@ -160,7 +171,7 @@ export const rankings: Ranking[] = [
           'L\'HDMI ARC relie la barre à une TV compatible et permet de piloter le volume avec la télécommande du téléviseur, tout en faisant transiter le son de la TV vers la barre par un seul câble.',
       },
     ],
-    lastUpdated: '2026-09-07',
+    lastUpdated: '2026-11-30',
   },
   {
     slug: 'meilleures-barres-de-son-pc-sans-fil',
@@ -175,6 +186,7 @@ export const rankings: Ranking[] = [
     items: [
       { soundbar: 'razer-leviathan-v2-x', why: 'La mieux notée du classement sans fil : compacte gaming, USB-C et RGB.' },
       { soundbar: 'creative-sound-blaster-gs3', why: 'Bluetooth 5.4, compacte, avec prise casque pratique.' },
+      { soundbar: 'creative-sound-blaster-gs5', why: 'Bluetooth 5.3 avec USB-C, RVB et sortie casque : une barre de bureau, alimentée sur secteur.' },
       { soundbar: 'creative-stage-air-v2', why: 'Bluetooth 5.3 + batterie intégrée : la plus nomade et autonome.' },
       { soundbar: 'edifier-mg300', why: 'Jamais portée sur le marché français : la série MG n\'y est pas distribuée, elle reste difficile à obtenir en France.' },
     ],
@@ -190,7 +202,7 @@ export const rankings: Ranking[] = [
           'La Creative Stage Air V2 intègre une batterie et le Bluetooth 5.3, ce qui permet un usage réellement sans câble pendant quelques heures — pratique avec un PC portable en déplacement.',
       },
     ],
-    lastUpdated: '2026-09-15',
+    lastUpdated: '2026-11-30',
   },
   {
     slug: 'meilleures-barres-de-son-pc-avec-caisson',
@@ -205,6 +217,7 @@ export const rankings: Ranking[] = [
     items: [
       { soundbar: 'creative-sound-blaster-katana-v2', why: 'Caisson généreux et jusqu\'à 250 W crête.' },
       { soundbar: 'razer-leviathan-v2', why: 'Caisson 14 cm efficace, THX Spatial et RGB.' },
+      { soundbar: 'creative-stage-pro', why: 'Barre de 55 cm et caisson de 40 W RMS, avec HDMI ARC et Bluetooth 5.3.' },
       { soundbar: 'razer-leviathan-v2-pro', why: 'Techniquement la plus impressionnante du marché PC, mais Razer ne la distribue plus en France : à ne considérer qu\'en stock résiduel.' },
       { soundbar: 'creative-stage-v2', why: 'Creative ne la commercialise plus : conservée ici pour la comparaison, plus comme recommandation d\'achat.' },
     ],
@@ -220,7 +233,40 @@ export const rankings: Ranking[] = [
           'Au sol, près du bureau, sans le coincer dans un meuble fermé ni contre un mur pour éviter les résonances. Son niveau se règle généralement indépendamment de la barre.',
       },
     ],
-    lastUpdated: '2026-09-07',
+    lastUpdated: '2026-11-30',
+  },
+  {
+    slug: 'meilleures-enceintes-pc-gaming',
+    title: 'Les meilleures enceintes PC pour le gaming (kits 2.0 et 2.1)',
+    subtitle: 'Des enceintes de bureau à éclairage RVB, avec ou sans caisson',
+    metaDescription:
+      `Comparatif des meilleures enceintes PC gaming : kits 2.1 avec caisson et paires 2.0 pour le bureau, éclairage RVB, USB et Bluetooth. Sélection ${annee()}.`,
+    intro:
+      'Une barre de son se glisse sous l\'écran ; des enceintes se posent de chaque côté et offrent une vraie scène stéréo, souvent avec un caisson de basses. Ce classement réunit les kits d\'enceintes du catalogue pensés pour le jeu sur PC, d\'après les caractéristiques constructeur : un 2.1 THX de Razer, un 2.1 à éclairage LIGHTSYNC de Logitech, un 2.1 à molette sans fil et une paire 2.0 compacte. Ce ne sont pas des barres de son : elles demandent plus de largeur de bureau.',
+    items: [
+      { soundbar: 'razer-nommo-v2', why: 'THX Spatial Audio, enceintes de 3,2 pouces et caisson de 5,5 pouces : la mieux notée du classement, mais Razer ne communique aucune puissance en watts.' },
+      { soundbar: 'logitech-g560', why: 'Le plus puissant des kits qui annoncent une puissance (120 W RMS) et un éclairage LIGHTSYNC qui réagit au jeu ; conception de 2018, Bluetooth 4.1.' },
+      { soundbar: 'logitech-z407', why: 'Un des meilleurs rapports qualité-prix du classement : molette de contrôle sans fil, caisson et Bluetooth, mais sans RVB.' },
+      { soundbar: 'edifier-g1500', why: 'Une paire 2.0 compacte avec RVB et Bluetooth 5.3, sans caisson : pour les petits bureaux.' },
+    ],
+    faq: [
+      {
+        question: 'Enceintes ou barre de son pour jouer sur PC ?',
+        answer:
+          'Des enceintes offrent une meilleure scène stéréo et, avec un caisson, des basses plus profondes ; elles prennent en revanche plus de place sur le bureau qu\'une barre. Notre guide « Barre de son ou enceintes pour PC » détaille le choix.',
+      },
+      {
+        question: 'Quelles enceintes PC gaming choisir ?',
+        answer:
+          'Sur le papier, le Razer Nommo V2 est le mieux noté du classement grâce au THX Spatial Audio ; le Logitech G560 annonce 120 W RMS et un éclairage qui réagit au jeu ; le Logitech Z407 vise l\'équilibre avec sa molette sans fil et son caisson.',
+      },
+      {
+        question: 'Faut-il un caisson de basses avec des enceintes de bureau ?',
+        answer:
+          'Pour le jeu et les films, un caisson apporte un grave physique que des enceintes 2.0 ne reproduisent pas. Une paire 2.0 comme l\'Edifier G1500 convient mieux à un petit bureau et à un usage mixte musique et bureautique.',
+      },
+    ],
+    lastUpdated: '2026-11-30',
   },
 ];
 

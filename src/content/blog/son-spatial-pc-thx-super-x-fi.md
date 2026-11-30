@@ -2,7 +2,7 @@
 title: "Le son spatial sur PC : THX Spatial vs Super X-Fi"
 description: "THX Spatial Audio chez Razer, Super X-Fi chez Creative : on explique ce que valent ces technologies de son spatial sur PC et quand elles font la différence."
 publishedAt: 2026-06-14
-updatedAt: 2026-10-01
+updatedAt: 2026-11-30
 tags: ["son spatial", "gaming", "technique"]
 readingMinutes: 6
 cover: /images/blog/son-spatial-pc-thx-super-x-fi.webp
@@ -18,6 +18,8 @@ Le son spatial cherche à recréer une scène sonore en trois dimensions à part
 ## THX Spatial Audio (Razer)
 
 Le THX Spatial Audio équipe les barres Razer Leviathan (V2, V2 Pro) et leur logiciel Synapse. Il élargit la scène et améliore le repérage directionnel, particulièrement utile en jeu solo. La Leviathan V2 Pro pousse le concept plus loin avec un **suivi de tête** par caméra infrarouge qui recentre la bulle sonore sur le joueur. Si le gaming est votre usage principal, [le classement gaming](/classements/meilleures-barres-de-son-pc-gaming/) détaille les modèles taillés pour cet usage.
+
+Côté enceintes, le [Razer Nommo V2](/barres-de-son/razer-nommo-v2/) reprend le THX Spatial Audio dans un kit 2.1 de bureau.
 
 ## Super X-Fi (Creative)
 

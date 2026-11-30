@@ -123,7 +123,7 @@ pushAlt(
 // Point 6 — Puissance utile pour la pièce.
 const watts = sb.powerRmsWatts ?? (sb.powerPeakWatts ? Math.round(sb.powerPeakWatts / 2) : 0);
 const wattsKnown = watts > 0;
-const relatedGuides = ['comment-choisir-barre-de-son-pc', 'comment-installer-barre-de-son-pc']
+const relatedGuides = ['comment-choisir-barre-de-son-pc', 'comment-installer-barre-de-son-pc', 'barre-de-son-vs-enceintes-pc']
   .map((s) => getGuide(s))
   .filter((g): g is NonNullable<typeof g> => Boolean(g));
 

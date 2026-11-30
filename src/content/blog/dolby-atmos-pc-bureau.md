@@ -3,7 +3,7 @@ title: "Dolby Atmos sur PC : réalité, limites et ce qui change à un bureau"
 metaTitle: "Dolby Atmos sur PC : ce qui marche vraiment à un bureau"
 description: "Dolby Atmos sur PC : objet par objet, ce que le format passe vraiment via USB-C, jack ou HDMI, et quand la promesse immersive se concrétise sur un bureau."
 publishedAt: 2026-10-13
-updatedAt: 2026-10-13
+updatedAt: 2026-11-30
 tags: ["son spatial", "technique", "connectique"]
 readingMinutes: 6
 faq:
@@ -48,7 +48,7 @@ Le tableau ci-dessous résume ce que chaque type de connexion peut transporter.
 | HDMI ARC / eARC | Oui | Bitstream Atmos | Écran avec port ARC et barre compatible Atmos |
 | Bluetooth | Non | SBC, aptX, LDAC ou AAC | Codecs audio compressés, pas de transport bitstream |
 
-Sur [le classement des barres polyvalentes PC / console / TV](/classements/meilleures-barres-de-son-pc-polyvalentes/), les modèles avec entrée HDMI ARC sont les seuls à pouvoir recevoir un signal Atmos — via un écran ou une TV intermédiaire.
+Sur [le classement des barres polyvalentes PC / console / TV](/classements/meilleures-barres-de-son-pc-polyvalentes/), les modèles avec entrée HDMI ARC sont les seuls à pouvoir recevoir un signal Atmos — via un écran ou une TV intermédiaire. À noter : la [Creative Stage Pro](/barres-de-son/creative-stage-pro/) annonce du Dolby Audio avec HDMI ARC, et non du Dolby Atmos, d'après les caractéristiques du constructeur.
 
 ## Atmos « vrai » contre Atmos « virtuel »
 

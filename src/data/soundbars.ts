@@ -406,7 +406,7 @@ const saisie: SoundbarInput[] = [
     lastUpdated: '2026-06-13',
     priceCheckedAt: '2026-09-07',
     availability: 'fin-de-commercialisation',
-    alternative: 'creative-stage-360',
+    alternative: 'creative-stage-pro',
     releaseYear: 2021,
   },
   {

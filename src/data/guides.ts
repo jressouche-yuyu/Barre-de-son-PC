@@ -30,6 +30,10 @@ export const guides: Guide[] = [
         why: 'La plus polyvalente : connectique complète (USB-C, optique, HDMI ARC) et Super X-Fi pour relier PC, console et TV.',
       },
       {
+        soundbar: 'creative-stage-pro',
+        why: 'Une vraie barre 2.1 avec caisson et HDMI ARC : pour relier PC et TV sans multiplier les appareils.',
+      },
+      {
         soundbar: 'creative-sound-blaster-gs3',
         why: 'Mini-barre à petit prix avec prise casque en façade : idéale en bureautique et pour un premier achat.',
       },
@@ -124,7 +128,7 @@ export const guides: Guide[] = [
   },
   {
     slug: 'barre-de-son-vs-enceintes-pc',
-    picksHeading: 'Nos barres de son recommandées',
+    picksHeading: 'Nos recommandations : barres de son et kits d\'enceintes',
     picks: [
       {
         soundbar: 'razer-leviathan-v2-x',
@@ -137,6 +141,14 @@ export const guides: Guide[] = [
       {
         soundbar: 'creative-sound-blaster-katana-v2',
         why: 'Polyvalente et richement connectée, elle remplace avantageusement un kit d\'enceintes encombrant.',
+      },
+      {
+        soundbar: 'razer-nommo-v2',
+        why: 'Côté enceintes : un kit 2.1 THX Spatial Audio pour un bureau assez large, avec une vraie scène stéréo.',
+      },
+      {
+        soundbar: 'logitech-g560',
+        why: 'Côté enceintes aussi : 120 W RMS annoncés et un éclairage LIGHTSYNC, au prix de deux satellites et d\'un caisson à poser.',
       },
     ],
     title: 'Barre de son ou enceintes pour PC : que choisir ?',

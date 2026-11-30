@@ -53,6 +53,13 @@ Les 7 classements (`src/data/rankings.ts`) :
 `meilleures-barres-de-son-pc` (**page pilier**), `-gaming`, `-pas-cheres`,
 `-compactes`, `-polyvalentes`, `-sans-fil`, `-avec-caisson`.
 
+**Mise à jour du 30/11/2026 :** le catalogue compte désormais **17 produits** et il y a
+**8 classements** : `meilleures-enceintes-pc-gaming` (kits 2.0 / 2.1 : `razer-nommo-v2`,
+`logitech-g560`, `logitech-z407`, `edifier-g1500`) s'ajoute aux sept ci-dessus. Les quatre
+produits ajoutés (`creative-stage-pro`, `creative-sound-blaster-gs5`, `logitech-g560`,
+`razer-nommo-v2`) figurent dans les classements où leurs caractéristiques le justifient : lis
+`rankings.ts` avant de réordonner, ne repars pas de l'état du 07/09.
+
 Relève la note calculée et la disponibilité de chaque produit avant de trancher
 quoi que ce soit — c'est la seule base objective :
 
