@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12",
+    "label": "Décembre 2026",
+    "publishedAt": "2026-12-01",
+    "status": "nouveautes",
+    "headline": "Décembre 2026 : le catalogue passe à dix-sept références avec quatre nouvelles fiches — la Creative Stage Pro entre en sélection.",
+    "intro": "Les dix-sept fiches du catalogue ont été revérifiées à la source ce mois-ci — pages constructeur sur plusieurs locales, disponibilité chez les revendeurs français, gammes de prix. Quatre produits ont intégré le catalogue le 30 novembre : la Creative Stage Pro (sortie 2025), la Creative Sound Blaster GS5 (sortie 2024), le Logitech G560 (sortie 2018) et le Razer Nommo V2 (sortie 2023) ; les trois derniers rejoignent le nouveau classement enceintes gaming 2.0/2.1 créé à cette occasion. La Creative Stage Pro — 2.1 avec caisson dédié, 80 W RMS, Dolby Audio, SuperWide et HDMI ARC, d'après les caractéristiques constructeur — obtient une note de 8,1 et entre dans la sélection ce mois-ci, en quatrième position. Les premières recommandations restent inchangées : la Creative Sound Blaster Katana V2 conserve la meilleure note du catalogue parmi les modèles distribués, et la Razer Leviathan V2 demeure la référence gaming avec caisson. Aucune sortie n'a été confirmée pour janvier 2027 à ce jour ; le CES, prévu en janvier, est le prochain salon à surveiller pour d'éventuelles annonces de constructeurs.",
+    "picks": [
+      { "soundbar": "creative-sound-blaster-katana-v2", "note": "Meilleure note du catalogue parmi les modèles distribués : connectique la plus complète (USB-C, jack, optique, HDMI ARC, Bluetooth), tri-amplifiée, 250 W crête — d'après les caractéristiques constructeur." },
+      { "soundbar": "razer-leviathan-v2", "note": "Caisson dédié, THX Spatial Audio et Chroma RGB sur 18 zones : la référence gaming toujours au catalogue Razer France, pour un setup de bureau avec impact dans les basses." },
+      { "soundbar": "creative-sound-blaster-katana-v2x", "note": "Deux micros à formation de faisceau, Super X-Fi et caisson compact : la seule du catalogue pensée pour la visioconférence sans casque." },
+      { "soundbar": "creative-stage-pro", "note": "Nouvelle entrée en sélection ce mois-ci : 80 W RMS, caisson filaire, SuperWide et Dolby Audio, HDMI ARC — d'après les caractéristiques constructeur Creative (sortie 2025), le meilleur rapport qualité-prix parmi les 2.1 avec caisson du catalogue." },
+      { "soundbar": "razer-leviathan-v2-x", "note": "Un seul câble USB-C pour l'alimentation et l'audio, 40 cm de large, Chroma RGB 14 zones : le choix compact pour les setups réduits ou les ordinateurs portables." }
+    ],
+    "newReleases": [],
+    "upcoming": [
+      "Aucune sortie confirmée pour janvier 2027 à ce jour.",
+      "Le CES (janvier 2027) est le prochain salon à surveiller : Creative, Razer et Logitech y annoncent régulièrement leurs nouveautés de début d'année."
+    ]
+  },
+  {
     "id": "2026-11",
     "label": "Novembre 2026",
     "publishedAt": "2026-11-01",
