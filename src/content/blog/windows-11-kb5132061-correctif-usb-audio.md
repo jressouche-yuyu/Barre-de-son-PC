@@ -3,7 +3,7 @@ title: "KB5132061 : Windows 11 corrige enfin les pannes audio USB — ce que ça
 metaTitle: "KB5132061 : le correctif Windows pour l'audio USB PC"
 description: "Le patch KB5132061 du 10 novembre corrige le Code 10 USB qui rendait muette une barre de son PC depuis les mises à jour de septembre. Voici la marche à suivre."
 publishedAt: 2026-11-17
-updatedAt: 2026-11-17
+updatedAt: 2026-11-30
 tags: ["windows", "tutoriel", "technique"]
 readingMinutes: 4
 faq:
@@ -24,7 +24,7 @@ sources:
     url: "https://windowsreport.com/windows-11-kb5132061-november-2026-patch-finally-fixes-usb-audio-issues/"
     publisher: "WindowsReport"
 cover: "/images/blog/windows-11-kb5132061-correctif-usb-audio.webp"
-coverAlt: "Câble USB-C de haute qualité avec connecteur présenté sur un élégant fond en marbre pour les passionnés de technologie."
+coverAlt: "Ordinateur portable relié à une barre de son par un câble USB-C lumineux, avec une coche verte au centre pour signifier que le son est rétabli"
 ---
 
 Le Patch Tuesday du 10 novembre referme enfin le dossier ouvert en septembre : Microsoft confirme que KB5132061 résout les pannes audio USB de type Code 10 qui ont rendu muettes des barres de son et des casques connectés par USB sur Windows 11 pendant plusieurs semaines.
