@@ -149,6 +149,18 @@
         "https://windowsreport.com/windows-11-kb5132061-november-2026-patch-finally-fixes-usb-audio-issues/"
       ],
       "topic": "windows, tutoriel, technique"
+    },
+    {
+      "slug": "windows-11-le-audio-bluetooth-stereo-micro",
+      "title": "Bluetooth LE Audio sur PC : Windows 11 teste le son stéréo avec le micro actif",
+      "date": "2026-12-01",
+      "origin": "auto",
+      "sourceUrls": [
+        "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10032",
+        "https://www.neowin.net/news/new-windows-11-experimental-builds-bring-better-bluetooth-le-audio-support/",
+        "https://windowsforum.com/news/windows-11-build-26340-10032-tests-48-khz-bluetooth-le-audio-stereo-during-calls.453486/"
+      ],
+      "topic": "windows, bluetooth, technique"
     }
   ]
 }
