@@ -8,7 +8,12 @@
  * Un SIRET inventé est pire qu'un champ vide : il est faux tout en ayant l'air
  * vrai, et il engage la responsabilité de l'éditeur.
  *
- * Le seul champ pré-rempli est l'hébergeur : le dépôt se déploie sur GitHub
+ * 03/12/2026 : nom, forme juridique et SIRET renseignés d'après un e-mail de
+ * l'Urssaf transmis par l'éditeur (clé de contrôle du SIRET vérifiée). Restent
+ * à compléter : adresse, téléphone (l'éditeur ne veut pas les publier à ce
+ * jour) et régime de TVA.
+ *
+ * Autre champ pré-rempli : l'hébergeur : le dépôt se déploie sur GitHub
  * Pages (.github/workflows/deploy.yml + public/CNAME). Il reste assorti d'un
  * marqueur de confirmation, et son adresse postale n'est pas devinée.
  */
@@ -70,47 +75,15 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
       <dl class="legal">
         <div class="legal-row">
           <dt>Nom ou raison sociale</dt>
-          <dd>
-            <span class="todo"
-              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
-                class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — nom ou raison sociale de l'éditeur]</span
-            >
-          </dd>
+          <dd>Jonas Ressouche</dd>
         </div>
         <div class="legal-row">
           <dt>Forme juridique</dt>
-          <dd>
-            <span class="todo"
-              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
-                class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — forme juridique : personne physique, entrepreneur
-              individuel, micro-entreprise, SASU, SARL…]</span
-            >
-          </dd>
+          <dd>Entrepreneur individuel (micro-entrepreneur)</dd>
         </div>
         <div class="legal-row">
           <dt>Immatriculation</dt>
-          <dd>
-            <span class="todo"
-              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
-                class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — numéro SIRET et ville du RCS si l'éditeur est
-              professionnel ; sinon indiquer « éditeur non professionnel, non
-              immatriculé »]</span
-            >
-          </dd>
-        </div>
-        <div class="legal-row">
-          <dt>Capital social</dt>
-          <dd>
-            <span class="todo"
-              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
-                class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — montant du capital social, uniquement si l'éditeur
-              est une société ; sinon supprimer cette ligne]</span
-            >
-          </dd>
+          <dd>SIRET : 999 961 899 00013</dd>
         </div>
         <div class="legal-row">
           <dt>Numéro de TVA intracommunautaire</dt>
@@ -118,8 +91,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             <span class="todo"
               ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — numéro de TVA intracommunautaire si l'éditeur y est
-              assujetti ; sinon supprimer cette ligne]</span
+              > [À COMPLÉTER — confirmer : TVA non applicable (article 293 B du CGI) ou numéro de TVA intracommunautaire]</span
             >
           </dd>
         </div>
@@ -129,8 +101,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             <span class="todo"
               ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — adresse postale complète du siège social ou du
-              domicile de l'éditeur]</span
+              > [À COMPLÉTER — adresse professionnelle de l'éditeur ; une adresse de domiciliation est possible]</span
             >
           </dd>
         </div>
@@ -144,18 +115,11 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             <span class="todo"
               ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — numéro de téléphone de contact de l'éditeur]</span
+              > [À COMPLÉTER — numéro de téléphone, ou renvoi vers le formulaire de contact : à arbitrer]</span
             >
           </dd>
         </div>
       </dl>
-
-      <p>
-        Un éditeur non professionnel peut ne pas rendre publiques ses coordonnées
-        personnelles, à condition de les avoir communiquées à son hébergeur et de
-        publier le nom de celui-ci. Ce choix, prévu par la LCEN, doit être
-        arbitré par l'éditeur avant la mise en ligne.
-      </p>
     </section>
 
     <section aria-labelledby="publication-titre">
@@ -163,13 +127,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
       <dl class="legal">
         <div class="legal-row">
           <dt>Directeur de la publication</dt>
-          <dd>
-            <span class="todo"
-              ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
-                class="sr-only">Information manquante :</span
-              > [À COMPLÉTER — nom et prénom du directeur de la publication]</span
-            >
-          </dd>
+          <dd>Jonas Ressouche</dd>
         </div>
         <div class="legal-row">
           <dt>Responsable de la rédaction</dt>
