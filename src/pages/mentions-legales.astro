@@ -21,7 +21,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Callout from '../components/Callout.astro';
 import Icon from '../components/Icon.astro';
-import { SITE } from '../consts';
+import { SITE, AFFICHER_A_COMPLETER } from '../consts';
 import { breadcrumbSchema } from '../lib/schema';
 import { url } from '../lib/url';
 
@@ -54,7 +54,8 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
       </p>
     </header>
 
-    <Callout title="Page en cours de complétion" icon="exclamation-triangle">
+    {AFFICHER_A_COMPLETER && (
+<Callout title="Page en cours de complétion" icon="exclamation-triangle">
       <p>
         Les informations d'identité de l'éditeur et de l'hébergeur ci-dessous
         sont signalées par la mention <strong>[À COMPLÉTER]</strong> lorsqu'elles
@@ -64,6 +65,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
         absente. Ces champs doivent être renseignés avant l'ouverture au public.
       </p>
     </Callout>
+)}
 
     <section aria-labelledby="editeur-titre">
       <h2 id="editeur-titre">Éditeur du site</h2>
@@ -85,7 +87,8 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
           <dt>Immatriculation</dt>
           <dd>SIRET : 999 961 899 00013</dd>
         </div>
-        <div class="legal-row">
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Numéro de TVA intracommunautaire</dt>
           <dd>
             <span class="todo"
@@ -95,7 +98,9 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             >
           </dd>
         </div>
-        <div class="legal-row">
+)}
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Siège social ou domicile</dt>
           <dd>
             <span class="todo"
@@ -105,11 +110,13 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             >
           </dd>
         </div>
+)}
         <div class="legal-row">
           <dt>Adresse électronique</dt>
           <dd><a href={`mailto:${email}`}>{email}</a></dd>
         </div>
-        <div class="legal-row">
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Téléphone</dt>
           <dd>
             <span class="todo"
@@ -119,6 +126,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             >
           </dd>
         </div>
+)}
       </dl>
     </section>
 
@@ -143,25 +151,25 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
     <section aria-labelledby="hebergeur-titre">
       <h2 id="hebergeur-titre">Hébergeur</h2>
       <p>
-        Le site est un site statique publié par GitHub Pages, d'après la
-        configuration de déploiement du dépôt. Les coordonnées ci-dessous sont
-        donc <strong>pré-remplies à confirmer</strong> par l'éditeur, et son
-        adresse postale n'a pas été devinée.
+        Le site est un site statique publié par GitHub Pages, d'après la configuration de déploiement du dépôt.
       </p>
       <dl class="legal">
         <div class="legal-row">
           <dt>Hébergeur</dt>
           <dd>
             GitHub, Inc. (service GitHub Pages)
-            <span class="todo"
+            {AFFICHER_A_COMPLETER && (
+<span class="todo"
               ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information à confirmer :</span
               > [À COMPLÉTER — confirmer l'hébergeur : GitHub, Inc. (GitHub Pages),
               pré-rempli d'après .github/workflows/deploy.yml et public/CNAME]</span
             >
+)}
           </dd>
         </div>
-        <div class="legal-row">
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Adresse postale de l'hébergeur</dt>
           <dd>
             <span class="todo"
@@ -172,7 +180,9 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             >
           </dd>
         </div>
-        <div class="legal-row">
+)}
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Téléphone de l'hébergeur</dt>
           <dd>
             <span class="todo"
@@ -183,6 +193,7 @@ const domain = SITE.url.replace(/^https?:\/\//, '');
             >
           </dd>
         </div>
+)}
       </dl>
     </section>
 

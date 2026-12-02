@@ -21,7 +21,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Callout from '../components/Callout.astro';
 import Icon from '../components/Icon.astro';
-import { SITE } from '../consts';
+import { SITE, AFFICHER_A_COMPLETER } from '../consts';
 import { breadcrumbSchema } from '../lib/schema';
 import { url } from '../lib/url';
 
@@ -33,7 +33,7 @@ const jsonLd = [breadcrumbSchema(crumbs)];
 
 const email = 'contact@barre-de-son-pc.fr';
 /** Date de rédaction de la présente politique (à mettre à jour à chaque révision). */
-const lastRevision = '7 septembre 2026';
+const lastRevision = '3 décembre 2026';
 ---
 
 <BaseLayout
@@ -56,7 +56,8 @@ const lastRevision = '7 septembre 2026';
       <p class="revision">Dernière mise à jour : {lastRevision}.</p>
     </header>
 
-    <Callout title="Page en cours de complétion" icon="exclamation-triangle">
+    {AFFICHER_A_COMPLETER && (
+<Callout title="Page en cours de complétion" icon="exclamation-triangle">
       <p>
         Certaines informations ci-dessous portent la mention
         <strong>[À COMPLÉTER]</strong>. Ce sont soit des données d'identité que
@@ -67,6 +68,7 @@ const lastRevision = '7 septembre 2026';
         d'en inventer un.
       </p>
     </Callout>
+)}
 
     <section aria-labelledby="responsable-titre">
       <h2 id="responsable-titre">Responsable du traitement</h2>
@@ -83,7 +85,8 @@ const lastRevision = '7 septembre 2026';
           <dt>Contact pour toute question</dt>
           <dd><a href={`mailto:${email}`}>{email}</a></dd>
         </div>
-        <div class="legal-row">
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Délégué à la protection des données</dt>
           <dd>
             <span class="todo"
@@ -95,6 +98,7 @@ const lastRevision = '7 septembre 2026';
             >
           </dd>
         </div>
+)}
       </dl>
       <p>
         Les autres informations relatives à l'éditeur figurent dans les
@@ -177,14 +181,18 @@ const lastRevision = '7 septembre 2026';
                 le site (art. 6.1.f du RGPD).
               </td>
               <td>
-                <span class="todo"
+{AFFICHER_A_COMPLETER ? (
+<span class="todo"
                   ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                     class="sr-only">Information manquante :</span
                   > [À COMPLÉTER — durée de conservation des journaux de connexion
                   appliquée par l'hébergeur GitHub Pages, à recopier depuis sa
                   documentation officielle]</span
                 >
-              </td>
+) : (
+'Non précisée à ce jour'
+)}
+</td>
             </tr>
             <tr>
               <th scope="row">
@@ -201,16 +209,21 @@ const lastRevision = '7 septembre 2026';
                 vous-même initiée (art. 6.1.f du RGPD).
               </td>
               <td>
-                <span class="todo"
+{AFFICHER_A_COMPLETER ? (
+<span class="todo"
                   ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                     class="sr-only">Information manquante :</span
                   > [À COMPLÉTER — fournisseur de la boîte e-mail de contact et
                   durée de conservation des messages reçus, par exemple 12 mois
                   après le dernier échange]</span
                 >
-              </td>
+) : (
+'Non précisée à ce jour'
+)}
+</td>
             </tr>
-            <tr>
+            {AFFICHER_A_COMPLETER && (
+<tr>
               <th scope="row">Mesure d'audience</th>
               <td>
                 Comprendre quelles pages sont consultées, sans identifier les
@@ -229,7 +242,9 @@ const lastRevision = '7 septembre 2026';
                 >
               </td>
             </tr>
-            <tr>
+)}
+            {AFFICHER_A_COMPLETER && (
+<tr>
               <th scope="row">Publicité et cookies publicitaires</th>
               <td>Sans objet à ce jour.</td>
               <td colspan="2">
@@ -242,6 +257,7 @@ const lastRevision = '7 septembre 2026';
                 >
               </td>
             </tr>
+)}
           </tbody>
         </table>
       </div>
@@ -267,16 +283,19 @@ const lastRevision = '7 septembre 2026';
           <dd>
             GitHub, Inc. (service GitHub Pages), qui traite les journaux
             techniques décrits ci-dessus en qualité de sous-traitant.
-            <span class="todo"
+            {AFFICHER_A_COMPLETER && (
+<span class="todo"
               ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
                 class="sr-only">Information à confirmer :</span
               > [À COMPLÉTER — confirmer les données de journalisation réellement
               collectées par GitHub Pages et le cadre de transfert applicable,
               d'après sa documentation officielle]</span
             >
+)}
           </dd>
         </div>
-        <div class="legal-row">
+        {AFFICHER_A_COMPLETER && (
+<div class="legal-row">
           <dt>Messagerie électronique</dt>
           <dd>
             <span class="todo"
@@ -287,6 +306,7 @@ const lastRevision = '7 septembre 2026';
             >
           </dd>
         </div>
+)}
       </dl>
       <p>
         Nous pouvons par ailleurs être tenus de transmettre des informations sur
@@ -304,7 +324,8 @@ const lastRevision = '7 septembre 2026';
         prévu par le chapitre V du RGPD : décision d'adéquation, clauses
         contractuelles types, ou adhésion à un cadre reconnu.
       </p>
-      <p>
+      {AFFICHER_A_COMPLETER && (
+<p>
         <span class="todo"
           ><span class="todo-icon" aria-hidden="true"><Icon name="exclamation-triangle" size="1em" /></span><span
             class="sr-only">Information à confirmer :</span
@@ -313,6 +334,7 @@ const lastRevision = '7 septembre 2026';
           leurs conditions ou leur avenant de traitement des données]</span
         >
       </p>
+)}
     </section>
 
     <section aria-labelledby="cookies-titre">

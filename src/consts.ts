@@ -58,3 +58,11 @@ export const NAV: { label: string; href: string }[] = [
   { label: 'Blog', href: '/blog' },
   { label: 'À propos', href: '/a-propos' },
 ];
+
+/**
+ * Pages légales (mentions-legales, confidentialite) : tant que false, les champs
+ * encore à renseigner (adresse, téléphone, TVA, coordonnées de l'hébergeur…)
+ * sont masqués au lieu d'afficher « [À COMPLÉTER] ». Passer à true pour les
+ * faire réapparaître et les remplir.
+ */
+export const AFFICHER_A_COMPLETER = false;
