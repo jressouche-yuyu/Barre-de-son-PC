@@ -85,6 +85,9 @@ const saisie: SoundbarInput[] = [
   {
     slug: 'razer-leviathan-v2',
     name: 'Razer Leviathan V2',
+    seoTitle: 'Razer Leviathan V2 : test, avis, fiche technique',
+    metaDescription:
+      'Razer Leviathan V2 : barre de son gaming USB avec caisson, THX Spatial Audio et RGB Chroma 18 zones. Points forts, limites et fiche technique.',
     amazonAsin: 'B09MMF7DLH',
     brand: 'Razer',
     price: 249,

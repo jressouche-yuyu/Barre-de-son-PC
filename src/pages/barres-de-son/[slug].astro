@@ -169,8 +169,8 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`Test ${sb.name} : avis, prix et fiche technique`}
-  description={sb.verdict}
+  title={sb.seoTitle ?? `Test ${sb.name} : avis, prix et fiche technique`}
+  description={sb.metaDescription ?? sb.verdict}
   path={`/barres-de-son/${sb.slug}`}
   ogType="article"
   modifiedTime={sb.lastUpdated}

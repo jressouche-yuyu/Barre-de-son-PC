@@ -73,6 +73,10 @@ export interface Soundbar {
   scores: ScoreBreakdown;
   /** Phrase d'accroche (≤ 160 caractères) — citable par les moteurs génératifs. */
   verdict: string;
+  /** Balise <title> de la fiche si elle doit différer du modèle par défaut (≤ 46 caractères, le suffixe du site s'ajoute). */
+  seoTitle?: string;
+  /** Meta description de la fiche (≤ 160 caractères) si elle doit différer du verdict. */
+  metaDescription?: string;
   /** Résumé éditorial de 2 à 4 phrases. */
   summary: string;
   pros: string[];
@@ -146,6 +150,11 @@ export interface Ranking {
   slug: string;
   /** Titre H1 / balise title optimisé requête. */
   title: string;
+  /**
+   * Balise <title> quand elle doit différer du H1 (sinon `title`). Viser 46 caractères
+   * au plus : le suffixe « | BarreSon PC » s'ajoute et Google coupe vers 60.
+   */
+  seoTitle?: string;
   /** Sous-titre éditorial. */
   subtitle: string;
   /** Image de couverture (chemin sous /public). Repli sur visuel génératif si absent. */

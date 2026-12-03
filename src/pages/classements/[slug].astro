@@ -42,7 +42,7 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={ranking.title}
+  title={ranking.seoTitle ?? ranking.title}
   description={ranking.metaDescription}
   path={`/classements/${ranking.slug}`}
   ogType="article"

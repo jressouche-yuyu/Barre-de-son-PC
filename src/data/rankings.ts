@@ -47,11 +47,12 @@ export const rankings: Ranking[] = [
   {
     slug: 'meilleures-barres-de-son-pc-gaming',
     title: 'Les meilleures barres de son PC pour le gaming',
+    seoTitle: `Barre de son gaming PC : le classement ${annee()}`,
     subtitle: 'Immersion, basses et RGB pour les setups joueurs',
     cover: '/images/rankings/meilleures-barres-de-son-pc-gaming.webp',
     coverAlt: 'Setup gaming avec barre de son et ambiance RGB',
     metaDescription:
-      `Comparatif des meilleures barres de son gaming pour PC : audio immersif, basses puissantes et éclairage RGB. Sélection ${annee()}.`,
+      `Quelle barre de son gaming pour PC ? Classement ${annee()} : son spatial (THX, Super X-Fi), basses, RGB et USB-C, établi d'après les caractéristiques constructeur.`,
     intro:
       'Pour le jeu, on attend d\'une barre de son une spatialisation convaincante (THX Spatial, Super X-Fi), des basses qui retranscrivent les explosions et, souvent, un éclairage RGB raccord avec le setup. Voici notre sélection orientée gaming, des modèles à son 3D aux options RGB compactes.',
     items: [
