@@ -53,7 +53,7 @@ export const guides: Guide[] = [
       },
       {
         heading: 'Faut-il un caisson de basses ?',
-        body: 'Un caisson dédié transforme l\'expérience pour le jeu et les films grâce à un grave physique (Razer Leviathan V2, Creative Katana V2, Stage V2). Il occupe toutefois de la place sous le bureau. Pour la bureautique, la visio et un petit espace, une barre compacte à radiateurs passifs (Leviathan V2 X, GS3, Stage Air V2) suffit largement.',
+        body: 'Un caisson dédié transforme l\'expérience pour le jeu et les films grâce à un grave physique (<a href="/barres-de-son/razer-leviathan-v2/">Razer Leviathan V2</a>, Creative Katana V2, Stage V2). Il occupe toutefois de la place sous le bureau. Pour la bureautique, la visio et un petit espace, une barre compacte à radiateurs passifs (Leviathan V2 X, GS3, Stage Air V2) suffit largement.',
       },
       {
         heading: 'Encombrement et placement sur le bureau',
@@ -61,7 +61,7 @@ export const guides: Guide[] = [
       },
       {
         heading: 'Gaming : RGB, son 3D et spatialisation',
-        body: 'Pour un setup gaming, l\'éclairage RGB synchronisable (Razer Chroma) et la spatialisation (THX Spatial Audio chez Razer, Super X-Fi chez Creative) sont des arguments. Le suivi de tête de la Leviathan V2 Pro pousse l\'immersion encore plus loin. En USB, la latence est négligeable ; pour le jeu compétitif en ligne, un casque reste souvent plus précis pour la localisation et le chat vocal.',
+        body: 'Pour un setup gaming, l\'éclairage RGB synchronisable (Razer Chroma) et la spatialisation (THX Spatial Audio chez Razer, Super X-Fi chez Creative) sont des arguments. Le suivi de tête de la Leviathan V2 Pro pousse l\'immersion encore plus loin. En USB, la latence est négligeable ; pour le jeu compétitif en ligne, un casque reste souvent plus précis pour la localisation et le chat vocal. Notre <a href="/classements/meilleures-barres-de-son-pc-gaming/">classement des barres de son PC pour le gaming</a> réunit les modèles les mieux notés sur ces critères.',
       },
       {
         heading: 'Budget : à quoi s\'attendre par tranche de prix',
@@ -98,7 +98,7 @@ export const guides: Guide[] = [
       },
       {
         heading: 'Étape 2 : relier le caisson (si présent)',
-        body: 'Avant la mise sous tension, reliez le caisson à la barre — filaire (Creative Stage V2) ou via son câble dédié (Razer Leviathan V2, Katana). Placez-le au sol ou sous le bureau, sans le coincer contre un mur pour éviter les résonances.',
+        body: 'Avant la mise sous tension, reliez le caisson à la barre — filaire (Creative Stage V2) ou via son câble dédié (<a href="/barres-de-son/razer-leviathan-v2/">Razer Leviathan V2</a>, Katana). Placez-le au sol ou sous le bureau, sans le coincer contre un mur pour éviter les résonances.',
       },
       {
         heading: 'Étape 3 : définir la sortie audio dans Windows',
@@ -170,7 +170,7 @@ export const guides: Guide[] = [
       },
       {
         heading: 'Quel choix selon votre usage ?',
-        body: 'Pour le jeu, les films et un bureau chargé, privilégiez une barre avec caisson (Razer Leviathan V2, Creative Katana V2). Pour la création audio, la musique et l\'écoute attentive, des enceintes de monitoring offrent une meilleure restitution. Pour la simple bureautique ou un petit espace, une barre compacte suffit.',
+        body: 'Pour le jeu, les films et un bureau chargé, privilégiez une barre avec caisson (<a href="/barres-de-son/razer-leviathan-v2/">Razer Leviathan V2</a>, Creative Katana V2). Pour la création audio, la musique et l\'écoute attentive, des enceintes de monitoring offrent une meilleure restitution. Pour la simple bureautique ou un petit espace, une barre compacte suffit.',
       },
     ],
     faq: [
