@@ -1,0 +1,38 @@
+name: Alarme prix et disponibilité
+
+# Chaque matin, interroge Amazon Creators API (amazon.fr) et ouvre un ticket si la
+# gamme de prix affichée sur le site n'est plus la bonne, ou si un produit n'est plus
+# vendu. Aucun prix n'est enregistré ni publié (licence Amazon : 24 h maximum) :
+# voir l'en-tête de scripts/alarme-prix.mjs.
+#
+# Secrets du dépôt à créer (Settings > Secrets and variables > Actions) :
+#   CREATORS_CREDENTIAL_ID, CREATORS_CREDENTIAL_SECRET, CREATORS_VERSION
+
+on:
+  schedule:
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  alarme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Contrôle des prix
+        env:
+          CREATORS_CREDENTIAL_ID: ${{ secrets.CREATORS_CREDENTIAL_ID }}
+          CREATORS_CREDENTIAL_SECRET: ${{ secrets.CREATORS_CREDENTIAL_SECRET }}
+          CREATORS_VERSION: ${{ secrets.CREATORS_VERSION }}
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/alarme-prix.mjs --issue

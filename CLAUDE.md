@@ -63,6 +63,8 @@ toujours accompagnée de sa date de relevé (`Soundbar.priceCheckedAt`), rendue 
 routine : elle tient même si la routine de relevé tombe en panne. Le schéma Product utilise
 `AggregateOffer` avec les bornes de gamme, jamais un `price`.
 
+**Licence Amazon (art. 2 (c) viii) : tout contenu issu de l'API, prix compris, est limité à 24 h de conservation.** Ne jamais écrire dans le dépôt un prix ou une gamme calculés automatiquement par l'API : les gammes restent un relevé éditorial manuel, l'API ne sert que d'alarme (`scripts/alarme-prix.mjs`).
+
 **Aucun montant en euros dans le corps d'un texte** — `scripts/news-check.mjs` refuse
 l'article.
 
@@ -107,6 +109,7 @@ est le seul fichier vers lequel la routine est pointée.
 | `scripts/news-ledger.json` + `news-record.mjs` | mémoire anti-doublon, versionnée dans Git |
 | `scripts/assign-photo.mjs` | illustration à trois étages, repli génératif garanti |
 | `scripts/faits-produits.md` | base anti-hallucination des 17 produits + désambiguïsation |
+| `scripts/alarme-prix.mjs` + `.github/workflows/alarme-prix.yml` | alarme quotidienne via Amazon Creators API : ouvre un ticket si une gamme affichée n'est plus la bonne ou si un produit n'est plus vendu. **Ne stocke et ne publie aucun prix** (licence : 24 h max) |
 | `scripts/verifie-rendu.mjs` | 17 contrôles sur le HTML réellement servi, après build |
 | `scripts/simule-cadence.mjs` | rejoue une année de réveils pour valider la cadence |
 | `scripts/{veille,produits,classements,liens}-playbook.md` | les quatre playbooks de routine (R1 blog, R2 fiches produits, R3 classements et sélection du mois, R4 liens) |
