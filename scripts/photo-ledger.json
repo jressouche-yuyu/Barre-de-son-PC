@@ -68,5 +68,12 @@
     "coverAlt": "Gros plan sur une main atteignant un haut-parleur sans fil sur un bureau à côté d'un ordinateur portable.",
     "theme": "barre de son bureau bluetooth ordinateur nuit",
     "assignedAt": "2026-12-01"
+  },
+  "post:barre-de-son-pc-batterie-integree": {
+    "stage": 1,
+    "image": "/images/blog/barre-de-son-pc-batterie-integree.webp",
+    "coverAlt": "Gros plan d'une main touchant un haut-parleur sans fil sur un bureau avec divers objets de bureau.",
+    "theme": "barre de son bureau batterie autonomie",
+    "assignedAt": "2026-12-04"
   }
 }
