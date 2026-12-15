@@ -92,18 +92,18 @@ export const rankings: Ranking[] = [
     intro:
       'Améliorer le son de son PC ne coûte pas forcément cher. Sous la barre des 120 €, on trouve un combo barre + caisson complet, des barres compactes RGB et des modèles nomades idéaux pour remplacer les haut-parleurs intégrés d\'un moniteur ou d\'un laptop. Voici les meilleurs choix à petit prix.',
     items: [
+      { soundbar: 'creative-stage-pro', why: 'La mieux notée du classement dans ce segment : combo barre + caisson (HDMI ARC, optique, Bluetooth 5.3) — d\'après les caractéristiques constructeur Creative, l\'alternative disponible à la Stage V2, arrêtée.' },
       { soundbar: 'razer-leviathan-v2-x', why: 'Barre gaming compacte USB-C avec RGB, la plus abordable des Razer.' },
-      { soundbar: 'creative-stage-pro', why: 'Le seul combo barre + caisson du classement, avec HDMI ARC : notre alternative disponible à la Stage V2, arrêtée.' },
       { soundbar: 'creative-sound-blaster-gs3', why: 'Mini-barre RGB avec SuperWide et prise casque, la plus compacte du classement.' },
-      { soundbar: 'creative-stage-air-v2', why: 'Barre nomade sur batterie pour les petits espaces.' },
       { soundbar: 'creative-sound-blaster-gs5', why: 'Barre RVB de 51 cm en USB-C avec sortie casque et télécommande : plus large et plus puissante que la GS3.' },
+      { soundbar: 'creative-stage-air-v2', why: 'Barre nomade sur batterie pour les petits espaces.' },
       { soundbar: 'creative-stage-v2', why: 'Creative ne la commercialise plus : conservée ici pour la comparaison, plus comme recommandation d\'achat.' },
     ],
     faq: [
       {
         question: 'Quelle barre de son PC à moins de 120 € choisir ?',
         answer:
-          'La Razer Leviathan V2 X est notre meilleur choix gaming compact dans ce segment : un seul câble USB-C, RGB sur 14 zones et seulement 40 cm de large. La Creative Sound Blaster GS3 ajoute une prise casque pratique et SuperWide pour la musique et la bureautique. La Creative Stage Air V2 se distingue par sa batterie intégrée pour les petits espaces. Pour un vrai combo barre + caisson, la Creative Stage Pro est la seule du classement.',
+          'La Creative Stage Pro est la première recommandation du classement dans ce segment : combo barre + caisson (HDMI ARC, optique et Bluetooth 5.3) sous 120 €, d\'après les caractéristiques constructeur Creative. Pour un usage gaming compact, la Razer Leviathan V2 X offre USB-C unique, RGB sur 14 zones et seulement 40 cm de large. La Creative Sound Blaster GS3 ajoute une prise casque pratique et SuperWide. La Creative Stage Air V2 se distingue par sa batterie intégrée pour les petits espaces.',
       },
       {
         question: 'Une barre de son à petit prix en vaut-elle la peine ?',
@@ -111,7 +111,7 @@ export const rankings: Ranking[] = [
           'Oui : face aux haut-parleurs intégrés d\'un moniteur ou d\'un PC portable, un modèle comme la Creative Stage Pro ou la Razer Leviathan V2 X apporte un gain de clarté et de basses immédiatement perceptible.',
       },
     ],
-    lastUpdated: '2026-11-30',
+    lastUpdated: '2026-12-15',
   },
   {
     slug: 'meilleures-barres-de-son-pc-compactes',
